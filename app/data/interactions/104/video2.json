@@ -1,0 +1,22 @@
+{
+    "name": "Video 2: The Products Table",
+
+    "assetManifest": [
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Directions",
+                "body": "<p>In this second Campaign Insights video, Erin helps you to break down the data that you’ll find in the products table.</p><p>In order to follow along with this video, make sure you’re looking at an order that contains video ad placements.</p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoPath": "assets/videos/products_101"
+}

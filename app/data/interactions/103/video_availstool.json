@@ -1,0 +1,23 @@
+{
+    "name": "Podcast",
+
+    "assetManifest": [
+        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Directions",
+                "body": "<p>Next up is the Avails Tool. You can access this tool by navigating to <a href='http://slingshot/aap/slingshot/forecast' target='_blank'>slingshot/aap/slingshot/forecast</a> in Google Chrome.</p><p>This tool looks and works like Slingshot to help you pull impression inventory forecasts for individual ad products. You may use this tool before recommending optimizations and revisions in the post-launch phase of your campaign. That’ll help us get <a href='http://www.cockneyrhymingslang.co.uk/slang/obi_wan_kenobi' target='_blank'>Obi-Wan</a> to the <a href='http://www.cockneyrhymingslang.co.uk/slang/pedal_and_crank' target='_blank'>Pedal & Crank</a>!</p><p>Let’s tune in as Erin O’Callaghan from the Revenue Operations Training & Enablement team walks us through how to use this tool. Feel free to follow along using the actual tool as well!</p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoPath": "assets/videos/products_101"
+}

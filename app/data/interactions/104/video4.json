@@ -1,0 +1,28 @@
+{
+    "name": "Video 4: Exporting",
+
+    "assetManifest": [
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Directions",
+                "body": "<p>In this final Campaign Insights video, Erin shows you how to easily export data for your client into canned and formatted reports.</p>"
+            }
+        ],
+        "conclusion": [
+            {
+                "header": "Directions",
+                "body": "<p></p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoPath": "assets/videos/products_101"
+}

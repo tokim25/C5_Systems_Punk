@@ -1,0 +1,29 @@
+{
+    "name": "Podcast",
+
+    "assetManifest": [
+        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51"
+    },
+
+    "text": {
+        "splash": [jho
+            {
+                "header": "Directions",
+                "body": "<p>Oy! You Performance lot! You blokes use some very different tools to perform your tasks. That’s because you work with non-guaranteed impression inventory. The Avails Tool and Slingshot isn’t built to measure our non-guaranteed inventory, so you’ll need to learn how to use something else.</p><p>Tune in as Erin O’Callaghan walks you through the basics of using YieldEx.</p>"
+            }
+        ],
+        "conclusion": [
+            {
+                "header": "Directions",
+                "body": "<p></p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoPath": "assets/videos/products_101"
+}

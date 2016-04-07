@@ -1,0 +1,196 @@
+{
+    "name": "Quiz",
+
+    "assetManifest": [
+        {"id": "gofish-bg-bl", "src": "assets/images/splashpages/gofish-bg-bl.png"}
+
+    ],
+
+    "colors": {
+        "backgroundColor": "#846899"
+    },
+
+    "randomize": true,
+    "randomizeChoices": true,
+    "maxAttempts": 3,
+    "pauseBeforeNextQuestion": 4000,
+
+    "text": {
+        "splash": [
+            {
+                "header": "Introduction",
+                "body": "<p>Alright, so you think you’ve got the chops to use these different systems now? Let’s put your money where you mouth is!</p>"
+            },
+            {
+                "header": "Directions",
+                "body": "<p>Answer the following questions correctly to move on with the School of Punk!</p>"
+            }
+        ],
+        "conclusion": [
+            {
+                "header": "Conclusion",
+                "body": "<p>George, I think he’s got it! You done a bang-up job, my friend!</p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "questions": [
+        {
+            "type": "choice",
+            "text": "In the pre-launch phase, this is the final destination for uploaded final creatives and metadata for each line item of an order. In the post-launch phase, Client Services uses this tool to monitor impression delivery for delivery and performance metrics.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "DFP",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Oy, you got it!",
+                        "body": "DFP stands for DoubleClick for Publishers and it’s one of the tools that you’ll need to know very well to monitor your campaigns! "
+                    }
+                },
+                {
+                    "text": "Salesforce",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, mate.",
+                        "body": "Salesforce is a customer relationship management — or CRM — software. It’s where we track revenue pipelines, opportunity progress and deal documentation."
+                    }
+                },
+                {
+                    "text": "Slingshot",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Close, but no cigar!",
+                        "body": "Final creatives might begin their journey in Slingshot, but it’s not where they end up."
+                    }
+                },
+                {
+                    "text": "The Kraken",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Uh what?",
+                        "body": "The Kraken is an internal tool to program brand station products for clients, like mixtapes! Try again!"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "This is a collection of different databases, one-sheets and resources that can be found in the Pandora Wiki. They are used to measure internal metrics, such as daily thumbs, weekly unique visitors, time spent listening, and Pandora’s reach in different demographic and geographic markets.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Sales Research Tools",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "By George, I think he’s got it!",
+                        "body": "The Sales Research Tools include some great insights and benchmarks, like video completion rates, audience insights and CTR benchmarks."
+                    }
+                },
+                {
+                    "text": "Salesforce Libraries",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, mate.",
+                        "body": "The Salesforce libraries plays host to campaign documentation, rate cards and other resources within Pandora."
+                    }
+                },
+                {
+                    "text": "Campaign Insights Tools",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nuh uh.",
+                        "body": "This tool is used to pull insights for optimization and upselling. It’s a good guess, but it’s not the one we’re talking about. "
+                    }
+                },
+                {
+                    "text": "AdJuster",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "AdJuster is a third-party ad server reporting aggregation tool. It helps you pull reports from multiple ad servers in a one-stop shop interface. "
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "This tool is used specifically by the Performance team to check for non-guaranteed impression inventory forecasts.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "YieldEx",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Yes yes yes!",
+                        "body": "Performance uses a different tool than the other sales channels because they are forecasting what non-guaranteed impression inventory may be available to sell for performance accounts."
+                    }
+                },
+                {
+                    "text": "Avails Tool",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, mate.",
+                        "body": "The Avails Tool does help pull inventory forecasts, but it’s just for guaranteed impressions."
+                    }
+                },
+                {
+                    "text": "DFA",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Uh, what?",
+                        "body": "DFA stands for DoubleClick for Advertisers. It’s a third party ad server, also known as a billing server. "
+                    }
+                },
+                {
+                    "text": "JIRA",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "JIRA is our ticketing tool for internal teams. You’d use this tool to create a task for the Audio and Design Advertising teams to assist with creative production."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "At what opportunity probability does Salesforce sync to Slingshot to generate an order shell?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "10%",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it, mate!",
+                        "body": "At 10%, Salesforce tells Slingshot to create an order shell so that we can start doing some media planning."
+                    }
+                },
+                {
+                    "text": "90%",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Oy, I think you overshot it.",
+                        "body": "At this stage, Slingshot should allow you to send an insertion order for approval. That’s a little ahead of where we want to be, innit?"
+                    }
+                },
+                {
+                    "text": "100%",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Oy, I think you overshot it.",
+                        "body": "At this stage, the opportunity is closed/won. That’s a little ahead of where we want to be, innit?"
+                    }
+                },
+                {
+                    "text": "0%",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Mate, you know that’s wrong, right?",
+                        "body": "Slingshot can only generate an order shell once a Salesforce opportunity is created. "
+                    }
+                }
+            ]
+        }
+    ]
+}
