@@ -29,10 +29,13 @@
         "conclusion": [
             {
                 "header": "Conclusion",
-                "body": "<p>George, I think he’s got it! You done a bang-up job, my friend!</p>"
+                "body": "<p>Mate, you passed with flying colors! You're well buffed to move on from this School of Punk at this point!</p>"
+            },
+            {
+                "header": "Badge Earned",
+                "body": "<p>You earned your final badge, <b>The Kaleidoscope</b> badge! This badge shows you've got the 360 on our systems! Congratulations!</p>"
             }
-        ],
-        "onscreenDirections": ""
+        ]
     },
 
     "questions": [

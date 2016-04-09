@@ -18,7 +18,11 @@
         ],
         "conclusion": [
             {
-                "header": "Directions",
+                "header": "Conclusion",
+                "body": "<p></p>"
+            },
+            {
+                "header": "Badge Earned",
                 "body": "<p></p>"
             }
         ],

@@ -17,11 +17,14 @@
         ],
         "conclusion": [
             {
-                "header": "Directions",
-                "body": "<p></p>"
+                "header": "Conclusion",
+                "body": "<p>Make sure you explore the Campaign Insights Tool before coming to the Sophomore year! There may be newer features than what's shown in these videos, and you'll need to make sure you have access. Ask your TA for some completed campaigns to see what insights you can pull from this data!</p>"
+            },
+            {
+                "header": "Badge Earned",
+                "body": "<p>You've earned another badge! It looks like you got <b>The Stick and Poke</b> badge. Stick and poke tattoos are proper legend! If you're too scared to get one yourself, at least you've got this badge to keep up your street cred!</p>"
             }
-        ],
-        "onscreenDirections": ""
+        ]
     },
 
     "videoPath": "assets/videos/products_101"
