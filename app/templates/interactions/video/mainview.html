@@ -1,14 +1,14 @@
 <script type="text/template" id="mainview-template">
 
-    <div id="video-view" style="background-color:<%= colors.backgroundColor %>;">
+    <div id="video-view">
         <div class="bg-texture">
+            <img src="assets/images/textures/<%= colors.backgroundImage %>.jpg" />
         </div>
 
-        <div class="module-title color-<%= modulename %>"><h1 style="color:<%= colors.highlightColor %>;"><%= name %></h1></div>
+        <div class="module-title"><h1><%= name %></h1></div>
 
         <div class="video-container">
             <video controls class="video"></video>
-            <div class="top"></div><div class="right"></div><div class="bottom"></div><div class="left"></div>
         </div>
 
 

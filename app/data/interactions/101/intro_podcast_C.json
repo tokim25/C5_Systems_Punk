@@ -1,0 +1,23 @@
+{
+    "name": "Introduction to Systems",
+
+    "assetManifest": [
+        {"id": "intropodcast-bg", "src": "assets/images/textures/bg1.jpg"}
+    ],
+
+    "colors": {
+        "backgroundImage": "bg1"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Introduction",
+                "body": "<p>You’re almost ready to raise hell at this gig, mate! But before you start <a href='http://www.cockneyrhymingslang.co.uk/slang/butcher_s_hook' target='_blank'>having a butcher’s</a> at your campaigns, you gotta know how to use Pandora’s various systems!</p><p>In this podcast, listen in as Tony Kim and Kristina Sands chat about some of the most common systems that you’ll use in your role.</p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoPath": "assets/videos/intropodcast_C"
+}

@@ -2,12 +2,18 @@
     "name": "Quiz",
 
     "assetManifest": [
-        {"id": "gofish-bg-bl", "src": "assets/images/splashpages/gofish-bg-bl.png"}
+        {"id": "bg-quiz", "src": "assets/images/textures/bg-quiz.jpg"},
+        {"id": "quiz-bg", "src": "assets/images/quiz/graffiti-hand.png"},
+        {"id": "hand", "src": "assets/images/quiz/graffiti-hand.png"},
+        {"id": "q-bg", "src": "assets/images/quiz/q-bg.png"},
+        {"id": "sign", "src": "assets/images/quiz/quiz-sign.png"},
+        {"id": "anarchy-sign-pos", "src": "assets/images/quiz/anarchy-sign-pos.png"},
+        {"id": "anarchy-sign-neg", "src": "assets/images/quiz/anarchy-sign-neg.png"}
 
     ],
 
     "colors": {
-        "backgroundColor": "#846899"
+        "backgroundImage": "bg-quiz"
     },
 
     "randomize": true,

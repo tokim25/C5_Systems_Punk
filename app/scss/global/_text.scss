@@ -2,12 +2,58 @@
 
 @font-face {
   font-family: 'ostrich_sansheavy';
-  src: url('../assets/fonts/ostrichsans-heavy-webfont.eot');
-  src: url('../assets/fonts/ostrichsans-heavy-webfont.eot?#iefix') format('embedded-opentype'),
-  url('../assets/fonts/ostrichsans-heavy-webfont.woff2') format('woff2'),
+  src: url('../assets/fonts/ostrichsans-heavy-webfont.woff2') format('woff2'),
   url('../assets/fonts/ostrichsans-heavy-webfont.woff') format('woff'),
-  url('../assets/fonts/ostrichsans-heavy-webfont.ttf') format('truetype'),
-  url('../assets/fonts/ostrichsans-heavy-webfont.svg#ostrich_sansheavy') format('svg');
+  url('../assets/fonts/ostrichsans-heavy-webfont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+@font-face {
+  font-family: 'shin_akiba_punxbold';
+  src: url('../assets/fonts/shinakibapunx_bold-webfont.woff2') format('woff2'),
+  url('../assets/fonts/shinakibapunx_bold-webfont.woff') format('woff'),
+  url('../assets/fonts/shinakibapunx_bold-webfont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+
+
+
+@font-face {
+  font-family: 'shin_akiba_punxregular';
+  src: url('../assets/fonts/shinakibapunx-webfont.woff2') format('woff2'),
+  url('../assets/fonts/shinakibapunx-webfont.woff') format('woff'),
+  url('../assets/fonts/shinakibapunx-webfont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+
+
+
+@font-face {
+  font-family: 'vtks_rashregular';
+  src: url('../assets/fonts/vtks_rash-webfont.woff2') format('woff2'),
+  url('../assets/fonts/vtks_rash-webfont.woff') format('woff'),
+  url('../assets/fonts/vtks_rash-webfont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+
+
+
+@font-face {
+  font-family: 'cf_punkrockshowregular';
+  src: url('../assets/fonts/cf_punkrockshow-webfont.woff2') format('woff2'),
+  url('../assets/fonts/cf_punkrockshow-webfont.woff') format('woff'),
+  url('../assets/fonts/cf_punkrockshow-webfont.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 
@@ -15,8 +61,7 @@
 
 @font-face {
   font-family: 'avenir-black';
-  src: url("../assets/fonts/avenirltstd-black-webfont.eot");
-  src: url("../assets/fonts/avenirltstd-black-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/avenirltstd-black-webfont.woff") format("woff"), url("../assets/fonts/avenirltstd-black-webfont.ttf") format("truetype");
+  src: url('../assets/fonts/avenirltstd-black-webfont.woff') format('woff'), url('../assets/fonts/avenirltstd-black-webfont.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
@@ -36,25 +81,27 @@ body{
   font-family: $font-body;
   font-weight: 300;
   font-size:62.5%; /* 1em = 10px */
-  color: white;
+  color: black;
 }
 
 h1 {
   font-family: $font-h1;
-  font-size: 3em;
+  font-size: 30px;
   font-weight: 700;
   margin: 10px 0px;
-  color: white;
-
+  color: black;
 
 }
 
 h2 {
   font-family:$font-h2;
-  font-size: 2.2em;
+  font-size: 2.0em;
   font-weight: 400;
-  margin: 10px 0px;
-  color: white;
+  margin: 10px 0px 20px;
+  color: black;
+  text-align: center;
+  text-transform: lowercase;
+  letter-spacing: 5px;
 }
 
 h3 {
@@ -70,7 +117,7 @@ p {
   line-height:120%;
   font-size:1.6em;
   margin: 5px 0px;
-  color: white;
+  color: black;
 }
 
 ul, ol {

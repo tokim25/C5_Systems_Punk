@@ -1,12 +1,12 @@
 {
-    "name": "Podcast",
+    "name": "Lab",
 
     "assetManifest": [
-        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+        {"id": "lab-bg", "src": "assets/images/textures/bg5.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg5"
     },
 
     "text": {
@@ -26,7 +26,5 @@
                 "body": "<p></b>The Scowl and Slouch</b> badge! This one is pretty rare. It was only handed out at a secret concert at a small pub in Liverpool a few years ago. Definitely a keeper!</p>"
             }
         ]
-    },
-
-    "videoPath": "assets/videos/products_101"
+    }
 }

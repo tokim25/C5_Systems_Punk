@@ -2,10 +2,11 @@
     "name": "Video 4: Exporting",
 
     "assetManifest": [
+        {"id": "bg9", "src": "assets/images/textures/bg9.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg9"
     },
 
     "text": {
@@ -27,5 +28,5 @@
         ]
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/campaigninsights_4"
 }

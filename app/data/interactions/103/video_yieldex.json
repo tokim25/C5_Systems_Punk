@@ -1,12 +1,12 @@
 {
-    "name": "Podcast",
+    "name": "YieldEx",
 
     "assetManifest": [
-        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+        {"id": "yieldex-bg", "src": "assets/images/textures/bg4.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg4"
     },
 
     "text": {
@@ -25,5 +25,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/yieldex"
 }

@@ -1,12 +1,12 @@
 {
-    "name": "Podcast",
+    "name": "The Avails Tool",
 
     "assetManifest": [
-        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+        {"id": "availstool-bg", "src": "assets/images/textures/bg3.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg3"
     },
 
     "text": {
@@ -19,5 +19,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/availstool"
 }

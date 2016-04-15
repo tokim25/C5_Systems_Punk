@@ -1,40 +1,37 @@
 
 
-@mixin standard-button ($textcolor:#613d79, $fontsize:2.0em, $bgcolor: '#ffff66') {
+@mixin standard-button ($textcolor:#000, $fontsize:3.6em, $bgcolor:#ffffff) {
   box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
+  width: 200px;
+  height: 73px;
+  padding-top: 22px;
   color: $textcolor;
   font-size: $fontsize;
   font-weight: 700;
   font-family: $font-button;
 
-  background: #{$bgcolor};
+  background: url(../assets/images/ui/buttons/button-bg.png);
 
   text-align: center;
 
-  @include border-radius(6px);
-  //@include box-shadow(rgba(0,0,0,.3) 2px 2px 6px);
+  @include rotate(3deg);
 
   &:hover {
-    color: darken($textcolor, 0.2%);
-    @include scale(1.1, 1.1);
+    @include rotate(-4deg);
   }
 
   &:active {
-    @include scale(1.0, 1.0);
+    @include rotate(-4deg);
   }
 
   &.disabled {
-    //background: #999999;
     cursor: default;
     pointer-events: none;
     opacity: 0.4;
   }
 
   pointer-events: all;
-  transition: all 0.3s;
+  transition: all 0.2s;
 
   cursor: pointer;
 }
@@ -105,7 +102,6 @@
   margin-right: -2px;
   margin-left: 8px;
   text-align: center;
-  text-align: center;
   color: rgba(255,255,255,0.8);
   text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
   font-family: $font-body;
@@ -144,12 +140,9 @@
 .main-button {
   position: absolute;
   @include standard-button();
-  bottom: 5%;
-  right: 5%;
-  @include scale(1.2, 1.2);
-  &:hover {
-    @include scale(1.3, 1.3);
-  }
+  bottom: 25px;
+  right: 25px;
+
 
   &.disabled {
     //background: #999999;

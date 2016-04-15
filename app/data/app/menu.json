@@ -1,6 +1,6 @@
 {
     "assetManifest": [
-        {"id": "graffiti1", "src": "assets/images/menu/graffiti1.png"}
+        {"id": "menu-bg", "src": "assets/images/menu/menu-mock.jpg"}
 
     ],
     "colors": {"backgroundColor": "#854c9e"},

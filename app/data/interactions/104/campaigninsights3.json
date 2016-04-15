@@ -2,10 +2,11 @@
     "name": "Video 3: Geographies and Demographics",
 
     "assetManifest": [
+        {"id": "bg8", "src": "assets/images/textures/bg8.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg8"
     },
 
     "text": {
@@ -18,5 +19,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/campaigninsights_3"
 }

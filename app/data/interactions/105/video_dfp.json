@@ -2,13 +2,12 @@
     "name": "DFP",
 
     "assetManifest": [
-        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"}
+        {"id": "dfp-bg", "src": "assets/images/textures/bg10.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg10"
     },
-
     "text": {
         "splash": [
             {
@@ -25,5 +24,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/dfp"
 }

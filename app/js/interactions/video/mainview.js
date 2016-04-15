@@ -72,6 +72,7 @@ define([
             this.listenTo(this.splash, 'splash:complete', this.startInteraction);
 
             if (this.model.get('text').conclusion != undefined) {
+                this.hasConclusion = true;
                 var conclObj = {
                     colors: this.model.get('colors'),
                     name: this.model.get('name'),
@@ -136,7 +137,12 @@ define([
                 case 'submit':
                     break;
                 case 'continue':
-                    this.showConclusion();
+                    if (this.hasConclusion) {
+                        this.showConclusion();
+                    } else {
+                        this.endInteraction();
+                    }
+                    break;
             }
 
             vent.trigger('play_sfx', 'button_click');

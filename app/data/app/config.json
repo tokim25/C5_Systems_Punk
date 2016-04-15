@@ -58,7 +58,7 @@
         },
         {
             "name": "Menu",
-            "path": "app/menu/menumodule",
+            "path": "app/menu/menumodule-dev",
             "url": "data/app/menu.json"
         },
         {

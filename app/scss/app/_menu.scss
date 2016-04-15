@@ -110,53 +110,49 @@
 #menu-dev-container0 {
   position: absolute;
   width: 350px;
-  top: 1120px;
+  top: 100px;
   left: 50%;
-  margin-left: -260px;
+  margin-left: 0px;
 }
 
 #menu-dev-container1 {
   position: absolute;
   width: 400px;
-  top: 2050px;
+  top: 400px;
   left: 50%;
-  margin-left: 210px;
+  margin-left: 0px;
 }
 
 #menu-dev-container2 {
   position: absolute;
-  width: 350px;
-  top: 2635px;
+  width: 400px;
+  top: 800px;
   left: 50%;
-  margin-left: -580px;
-  @include rotate(-8deg);
+  margin-left: 0px;
 }
 
 #menu-dev-container3 {
   position: absolute;
   width: 400px;
-  top: 3452px;
+  top: 1200px;
   left: 50%;
-  margin-left: -320px;
-  @include rotate(4deg);
+  margin-left: 0px;
 }
 
 #menu-dev-container4 {
   position: absolute;
   width: 400px;
-  top: 4120px;
+  top: 1600px;
   left: 50%;
-  margin-left: 115px;
-  @include rotate(-4deg);
+  margin-left: 0px;
 }
 
 #menu-dev-container5 {
   position: absolute;
   width: 400px;
-  top: 4672px;
+  top: 2000px;
   left: 50%;
-  margin-left: -610px;
-  @include rotate(-5deg);
+  margin-left: 0px;
 }
 
 .menu-button {

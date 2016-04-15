@@ -2,10 +2,11 @@
     "name": "Video 2: The Products Table",
 
     "assetManifest": [
+        {"id": "bg7", "src": "assets/images/textures/bg7.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg7"
     },
 
     "text": {
@@ -18,5 +19,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/campaigninsights_2"
 }

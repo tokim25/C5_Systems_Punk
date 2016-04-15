@@ -2,10 +2,11 @@
     "name": "Video 1: The Dashboard View",
 
     "assetManifest": [
+        {"id": "bg6", "src": "assets/images/textures/bg6.jpg"}
     ],
 
     "colors": {
-        "backgroundColor": "#600f51"
+        "backgroundImage": "bg6"
     },
 
     "text": {
@@ -18,5 +19,5 @@
         "onscreenDirections": ""
     },
 
-    "videoPath": "assets/videos/products_101"
+    "videoPath": "assets/videos/campaigninsights_1"
 }

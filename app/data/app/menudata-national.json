@@ -8,7 +8,7 @@
                     "title": "Introduction to Systems",
                     "moduleName": "IntroPodcast",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/101/intro_podcast.json",
+                    "url": "data/interactions/101/intro_podcast_A.json",
                     "status": 0,
                     "points": 10
                 }
@@ -63,7 +63,7 @@
                     "title": "Video 1: The Dashboard View",
                     "moduleName": "VideoDashboard",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/104/video1.json",
+                    "url": "data/interactions/104/campaigninsights1.json",
                     "status": 0,
                     "points": 10
                 },
@@ -71,7 +71,7 @@
                     "title": "Video 2: The Products Table",
                     "moduleName": "VideoProdTable",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/104/video2.json",
+                    "url": "data/interactions/104/campaigninsights2.json",
                     "status": 0,
                     "points": 10
                 },
@@ -79,7 +79,7 @@
                     "title": "Video 3: Geographies and Demographics",
                     "moduleName": "VideoGeoDem",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/104/video3.json",
+                    "url": "data/interactions/104/campaigninsights3.json",
                     "status": 0,
                     "points": 10
                 },
@@ -87,7 +87,7 @@
                     "title": "Video 4: Exporting",
                     "moduleName": "VideoExporting",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/104/video4.json",
+                    "url": "data/interactions/104/campaigninsights4.json",
                     "badge": {"id":"badge3", "name": "The Stick & Poke"},
                     "status": 0,
                     "points": 10

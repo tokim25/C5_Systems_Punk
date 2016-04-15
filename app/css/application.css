@@ -61,14 +61,32 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
 
 @font-face {
   font-family: 'ostrich_sansheavy';
-  src: url("../assets/fonts/ostrichsans-heavy-webfont.eot");
-  src: url("../assets/fonts/ostrichsans-heavy-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/ostrichsans-heavy-webfont.woff2") format("woff2"), url("../assets/fonts/ostrichsans-heavy-webfont.woff") format("woff"), url("../assets/fonts/ostrichsans-heavy-webfont.ttf") format("truetype"), url("../assets/fonts/ostrichsans-heavy-webfont.svg#ostrich_sansheavy") format("svg");
+  src: url("../assets/fonts/ostrichsans-heavy-webfont.woff2") format("woff2"), url("../assets/fonts/ostrichsans-heavy-webfont.woff") format("woff"), url("../assets/fonts/ostrichsans-heavy-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
+  font-family: 'shin_akiba_punxbold';
+  src: url("../assets/fonts/shinakibapunx_bold-webfont.woff2") format("woff2"), url("../assets/fonts/shinakibapunx_bold-webfont.woff") format("woff"), url("../assets/fonts/shinakibapunx_bold-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
+  font-family: 'shin_akiba_punxregular';
+  src: url("../assets/fonts/shinakibapunx-webfont.woff2") format("woff2"), url("../assets/fonts/shinakibapunx-webfont.woff") format("woff"), url("../assets/fonts/shinakibapunx-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
+  font-family: 'vtks_rashregular';
+  src: url("../assets/fonts/vtks_rash-webfont.woff2") format("woff2"), url("../assets/fonts/vtks_rash-webfont.woff") format("woff"), url("../assets/fonts/vtks_rash-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
+  font-family: 'cf_punkrockshowregular';
+  src: url("../assets/fonts/cf_punkrockshow-webfont.woff2") format("woff2"), url("../assets/fonts/cf_punkrockshow-webfont.woff") format("woff"), url("../assets/fonts/cf_punkrockshow-webfont.ttf") format("truetype");
   font-weight: normal;
   font-style: normal; }
 @font-face {
   font-family: 'avenir-black';
-  src: url("../assets/fonts/avenirltstd-black-webfont.eot");
-  src: url("../assets/fonts/avenirltstd-black-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/avenirltstd-black-webfont.woff") format("woff"), url("../assets/fonts/avenirltstd-black-webfont.ttf") format("truetype");
+  src: url("../assets/fonts/avenirltstd-black-webfont.woff") format("woff"), url("../assets/fonts/avenirltstd-black-webfont.ttf") format("truetype");
   font-weight: normal;
   font-style: normal; }
 .overlay-title, .progress-text, .progress-text-completed, .sound-text {
@@ -85,21 +103,24 @@ body {
   font-weight: 300;
   font-size: 62.5%;
   /* 1em = 10px */
-  color: white; }
+  color: black; }
 
 h1 {
-  font-family: "Avenir", sans-serif;
-  font-size: 3em;
+  font-family: "shin_akiba_punxregular", sans-serif;
+  font-size: 30px;
   font-weight: 700;
   margin: 10px 0px;
-  color: white; }
+  color: black; }
 
 h2 {
-  font-family: "Avenir", sans-serif;
-  font-size: 2.2em;
+  font-family: "cf_punkrockshowregular", sans-serif;
+  font-size: 2.0em;
   font-weight: 400;
-  margin: 10px 0px;
-  color: white; }
+  margin: 10px 0px 20px;
+  color: black;
+  text-align: center;
+  text-transform: lowercase;
+  letter-spacing: 5px; }
 
 h3 {
   font-family: "Avenir", sans-serif;
@@ -112,7 +133,7 @@ p {
   line-height: 120%;
   font-size: 1.6em;
   margin: 5px 0px;
-  color: white; }
+  color: black; }
 
 ul, ol {
   margin-left: 15px; }
@@ -136,7 +157,7 @@ html {
 body {
   height: 100vh;
   margin: 0;
-  background-color: #683c7c;
+  background-color: #dcd2a4;
   max-width: 1500px;
   background: #fff; }
 
@@ -170,7 +191,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, .splash-bg-elements, #video-view {
+.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, #video-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -192,28 +213,35 @@ body {
 .standard-button {
   position: absolute;
   box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
-  color: #613d79;
-  font-size: 2em;
+  width: 200px;
+  height: 73px;
+  padding-top: 22px;
+  color: #000;
+  font-size: 3.6em;
   font-weight: 700;
-  font-family: "Avenir", sans-serif;
-  background: #ffff66;
+  font-family: "vtks_rashregular", sans-serif;
+  background: url(../assets/images/ui/buttons/button-bg.png);
   text-align: center;
-  -moz-border-radius: 6px;
-  -webkit-border-radius: 6px;
-  border-radius: 6px;
+  -webkit-transform: rotate(3deg);
+  -moz-transform: rotate(3deg);
+  -ms-transform: rotate(3deg);
+  -o-transform: rotate(3deg);
+  transform: rotate(3deg);
   pointer-events: all;
-  transition: all 0.3s;
+  transition: all 0.2s;
   cursor: pointer; }
   .standard-button:hover {
-    color: #603d78;
-    -webkit-transform: scale(1.1, 1.1);
-    transform: scale(1.1, 1.1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .standard-button:active {
-    -webkit-transform: scale(1, 1);
-    transform: scale(1, 1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .standard-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -346,7 +374,6 @@ body {
   margin-right: -2px;
   margin-left: 8px;
   text-align: center;
-  text-align: center;
   color: rgba(255, 255, 255, 0.8);
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
   font-family: "Avenir", sans-serif;
@@ -389,39 +416,41 @@ body {
 .main-button {
   position: absolute;
   box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
-  color: #613d79;
-  font-size: 2em;
+  width: 200px;
+  height: 73px;
+  padding-top: 22px;
+  color: #000;
+  font-size: 3.6em;
   font-weight: 700;
-  font-family: "Avenir", sans-serif;
-  background: #ffff66;
+  font-family: "vtks_rashregular", sans-serif;
+  background: url(../assets/images/ui/buttons/button-bg.png);
   text-align: center;
-  -moz-border-radius: 6px;
-  -webkit-border-radius: 6px;
-  border-radius: 6px;
+  -webkit-transform: rotate(3deg);
+  -moz-transform: rotate(3deg);
+  -ms-transform: rotate(3deg);
+  -o-transform: rotate(3deg);
+  transform: rotate(3deg);
   pointer-events: all;
-  transition: all 0.3s;
+  transition: all 0.2s;
   cursor: pointer;
-  bottom: 5%;
-  right: 5%;
-  -webkit-transform: scale(1.2, 1.2);
-  transform: scale(1.2, 1.2); }
+  bottom: 25px;
+  right: 25px; }
   .main-button:hover {
-    color: #603d78;
-    -webkit-transform: scale(1.1, 1.1);
-    transform: scale(1.1, 1.1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .main-button:active {
-    -webkit-transform: scale(1, 1);
-    transform: scale(1, 1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .main-button.disabled {
     cursor: default;
     pointer-events: none;
     opacity: 0.4; }
-  .main-button:hover {
-    -webkit-transform: scale(1.3, 1.3);
-    transform: scale(1.3, 1.3); }
   .main-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -433,28 +462,35 @@ body {
   margin-left: 10px;
   margin-top: 20px;
   box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
-  color: #613d79;
-  font-size: 2em;
+  width: 200px;
+  height: 73px;
+  padding-top: 22px;
+  color: #000;
+  font-size: 3.6em;
   font-weight: 700;
-  font-family: "Avenir", sans-serif;
-  background: #ffff66;
+  font-family: "vtks_rashregular", sans-serif;
+  background: url(../assets/images/ui/buttons/button-bg.png);
   text-align: center;
-  -moz-border-radius: 6px;
-  -webkit-border-radius: 6px;
-  border-radius: 6px;
+  -webkit-transform: rotate(3deg);
+  -moz-transform: rotate(3deg);
+  -ms-transform: rotate(3deg);
+  -o-transform: rotate(3deg);
+  transform: rotate(3deg);
   pointer-events: all;
-  transition: all 0.3s;
+  transition: all 0.2s;
   cursor: pointer; }
   .popup-button:hover {
-    color: #603d78;
-    -webkit-transform: scale(1.1, 1.1);
-    transform: scale(1.1, 1.1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .popup-button:active {
-    -webkit-transform: scale(1, 1);
-    transform: scale(1, 1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   .popup-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -508,7 +544,7 @@ body {
   max-height: 900px;
   overflow: hidden;
   position: relative;
-  background-color: #683c7c;
+  background-color: #dcd2a4;
   text-align: center; }
 
 #load-holder {
@@ -668,7 +704,7 @@ body {
     height: 100vh;
     width: 100vw;
     overflow: hidden;
-    background: #683c7c; }
+    background: #dcd2a4; }
 
 #menu-view {
   position: absolute;
@@ -771,64 +807,44 @@ body {
 #menu-dev-container0 {
   position: absolute;
   width: 350px;
-  top: 1120px;
+  top: 100px;
   left: 50%;
-  margin-left: -260px; }
+  margin-left: 0px; }
 
 #menu-dev-container1 {
   position: absolute;
   width: 400px;
-  top: 2050px;
+  top: 400px;
   left: 50%;
-  margin-left: 210px; }
+  margin-left: 0px; }
 
 #menu-dev-container2 {
   position: absolute;
-  width: 350px;
-  top: 2635px;
+  width: 400px;
+  top: 800px;
   left: 50%;
-  margin-left: -580px;
-  -webkit-transform: rotate(-8deg);
-  -moz-transform: rotate(-8deg);
-  -ms-transform: rotate(-8deg);
-  -o-transform: rotate(-8deg);
-  transform: rotate(-8deg); }
+  margin-left: 0px; }
 
 #menu-dev-container3 {
   position: absolute;
   width: 400px;
-  top: 3452px;
+  top: 1200px;
   left: 50%;
-  margin-left: -320px;
-  -webkit-transform: rotate(4deg);
-  -moz-transform: rotate(4deg);
-  -ms-transform: rotate(4deg);
-  -o-transform: rotate(4deg);
-  transform: rotate(4deg); }
+  margin-left: 0px; }
 
 #menu-dev-container4 {
   position: absolute;
   width: 400px;
-  top: 4120px;
+  top: 1600px;
   left: 50%;
-  margin-left: 115px;
-  -webkit-transform: rotate(-4deg);
-  -moz-transform: rotate(-4deg);
-  -ms-transform: rotate(-4deg);
-  -o-transform: rotate(-4deg);
-  transform: rotate(-4deg); }
+  margin-left: 0px; }
 
 #menu-dev-container5 {
   position: absolute;
   width: 400px;
-  top: 4672px;
+  top: 2000px;
   left: 50%;
-  margin-left: -610px;
-  -webkit-transform: rotate(-5deg);
-  -moz-transform: rotate(-5deg);
-  -ms-transform: rotate(-5deg);
-  -o-transform: rotate(-5deg);
-  transform: rotate(-5deg); }
+  margin-left: 0px; }
 
 .menu-button {
   padding-left: 30px;
@@ -942,28 +958,35 @@ body {
 
 #intro-continue-button {
   box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
+  width: 200px;
+  height: 73px;
+  padding-top: 22px;
   color: white;
   font-size: 2em;
   font-weight: 700;
-  font-family: "Avenir", sans-serif;
-  background: #1fb7e7;
+  font-family: "vtks_rashregular", sans-serif;
+  background: url(../assets/images/ui/buttons/button-bg.png);
   text-align: center;
-  -moz-border-radius: 6px;
-  -webkit-border-radius: 6px;
-  border-radius: 6px;
+  -webkit-transform: rotate(3deg);
+  -moz-transform: rotate(3deg);
+  -ms-transform: rotate(3deg);
+  -o-transform: rotate(3deg);
+  transform: rotate(3deg);
   pointer-events: all;
-  transition: all 0.3s;
+  transition: all 0.2s;
   cursor: pointer; }
   #intro-continue-button:hover {
-    color: #fefefe;
-    -webkit-transform: scale(1.1, 1.1);
-    transform: scale(1.1, 1.1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   #intro-continue-button:active {
-    -webkit-transform: scale(1, 1);
-    transform: scale(1, 1); }
+    -webkit-transform: rotate(-4deg);
+    -moz-transform: rotate(-4deg);
+    -ms-transform: rotate(-4deg);
+    -o-transform: rotate(-4deg);
+    transform: rotate(-4deg); }
   #intro-continue-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -1360,31 +1383,38 @@ body {
       font-size: 3.0em; }
     .nav-info-container .help-popup .popup-button {
       box-sizing: border-box;
-      min-width: 120px;
-      height: 36px;
-      padding: 8px 15px;
+      width: 200px;
+      height: 73px;
+      padding-top: 22px;
       color: #333;
       font-size: 2em;
       font-weight: 700;
-      font-family: "Avenir", sans-serif;
-      background: #ffff66;
+      font-family: "vtks_rashregular", sans-serif;
+      background: url(../assets/images/ui/buttons/button-bg.png);
       text-align: center;
-      -moz-border-radius: 6px;
-      -webkit-border-radius: 6px;
-      border-radius: 6px;
+      -webkit-transform: rotate(3deg);
+      -moz-transform: rotate(3deg);
+      -ms-transform: rotate(3deg);
+      -o-transform: rotate(3deg);
+      transform: rotate(3deg);
       pointer-events: all;
-      transition: all 0.3s;
+      transition: all 0.2s;
       cursor: pointer;
       position: absolute;
       bottom: 25px;
       right: 25px; }
       .nav-info-container .help-popup .popup-button:hover {
-        color: #323232;
-        -webkit-transform: scale(1.1, 1.1);
-        transform: scale(1.1, 1.1); }
+        -webkit-transform: rotate(-4deg);
+        -moz-transform: rotate(-4deg);
+        -ms-transform: rotate(-4deg);
+        -o-transform: rotate(-4deg);
+        transform: rotate(-4deg); }
       .nav-info-container .help-popup .popup-button:active {
-        -webkit-transform: scale(1, 1);
-        transform: scale(1, 1); }
+        -webkit-transform: rotate(-4deg);
+        -moz-transform: rotate(-4deg);
+        -ms-transform: rotate(-4deg);
+        -o-transform: rotate(-4deg);
+        transform: rotate(-4deg); }
       .nav-info-container .help-popup .popup-button.disabled {
         cursor: default;
         pointer-events: none;
@@ -1660,7 +1690,7 @@ body {
 .pt-txt-header {
   position: relative;
   color: white;
-  font-family: "Avenir", sans-serif;
+  font-family: "shin_akiba_punxregular", sans-serif;
   font-weight: 400;
   font-size: 2.4em; }
 
@@ -1974,31 +2004,38 @@ body {
     padding: 0px; }
   .generic-popup .popup-button {
     box-sizing: border-box;
-    min-width: 120px;
-    height: 36px;
-    padding: 8px 15px;
+    width: 200px;
+    height: 73px;
+    padding-top: 22px;
     color: white;
     font-size: 2em;
     font-weight: 700;
-    font-family: "Avenir", sans-serif;
-    background: #663366;
+    font-family: "vtks_rashregular", sans-serif;
+    background: url(../assets/images/ui/buttons/button-bg.png);
     text-align: center;
-    -moz-border-radius: 6px;
-    -webkit-border-radius: 6px;
-    border-radius: 6px;
+    -webkit-transform: rotate(3deg);
+    -moz-transform: rotate(3deg);
+    -ms-transform: rotate(3deg);
+    -o-transform: rotate(3deg);
+    transform: rotate(3deg);
     pointer-events: all;
-    transition: all 0.3s;
+    transition: all 0.2s;
     cursor: pointer;
     position: absolute;
     right: 50px;
     bottom: 50px; }
     .generic-popup .popup-button:hover {
-      color: #fefefe;
-      -webkit-transform: scale(1.1, 1.1);
-      transform: scale(1.1, 1.1); }
+      -webkit-transform: rotate(-4deg);
+      -moz-transform: rotate(-4deg);
+      -ms-transform: rotate(-4deg);
+      -o-transform: rotate(-4deg);
+      transform: rotate(-4deg); }
     .generic-popup .popup-button:active {
-      -webkit-transform: scale(1, 1);
-      transform: scale(1, 1); }
+      -webkit-transform: rotate(-4deg);
+      -moz-transform: rotate(-4deg);
+      -ms-transform: rotate(-4deg);
+      -o-transform: rotate(-4deg);
+      transform: rotate(-4deg); }
     .generic-popup .popup-button.disabled {
       cursor: default;
       pointer-events: none;
@@ -2007,31 +2044,38 @@ body {
     color: #ff61bd; }
   .generic-popup.correct .popup-button {
     box-sizing: border-box;
-    min-width: 120px;
-    height: 36px;
-    padding: 8px 15px;
+    width: 200px;
+    height: 73px;
+    padding-top: 22px;
     color: white;
     font-size: 2em;
     font-weight: 700;
-    font-family: "Avenir", sans-serif;
-    background: #ff61bd;
+    font-family: "vtks_rashregular", sans-serif;
+    background: url(../assets/images/ui/buttons/button-bg.png);
     text-align: center;
-    -moz-border-radius: 6px;
-    -webkit-border-radius: 6px;
-    border-radius: 6px;
+    -webkit-transform: rotate(3deg);
+    -moz-transform: rotate(3deg);
+    -ms-transform: rotate(3deg);
+    -o-transform: rotate(3deg);
+    transform: rotate(3deg);
     pointer-events: all;
-    transition: all 0.3s;
+    transition: all 0.2s;
     cursor: pointer;
     position: absolute;
     right: 50px;
     bottom: 50px; }
     .generic-popup.correct .popup-button:hover {
-      color: #fefefe;
-      -webkit-transform: scale(1.1, 1.1);
-      transform: scale(1.1, 1.1); }
+      -webkit-transform: rotate(-4deg);
+      -moz-transform: rotate(-4deg);
+      -ms-transform: rotate(-4deg);
+      -o-transform: rotate(-4deg);
+      transform: rotate(-4deg); }
     .generic-popup.correct .popup-button:active {
-      -webkit-transform: scale(1, 1);
-      transform: scale(1, 1); }
+      -webkit-transform: rotate(-4deg);
+      -moz-transform: rotate(-4deg);
+      -ms-transform: rotate(-4deg);
+      -o-transform: rotate(-4deg);
+      transform: rotate(-4deg); }
     .generic-popup.correct .popup-button.disabled {
       cursor: default;
       pointer-events: none;
@@ -2040,40 +2084,20 @@ body {
     color: black;
     font-size: 1.8em; }
 
-.splash-container {
-  position: absolute;
-  top: 0px; }
-
 .splash-view {
   position: absolute; }
   .splash-view .popup-button {
     position: absolute;
-    bottom: 5%;
-    right: 5%;
-    -webkit-transform: scale(1.2, 1.2);
-    transform: scale(1.2, 1.2); }
-    .splash-view .popup-button:hover {
-      -webkit-transform: scale(1.3, 1.3);
-      transform: scale(1.3, 1.3); }
-    .splash-view .popup-button:active {
-      -webkit-transform: scale(1.2, 1.2);
-      transform: scale(1.2, 1.2); }
+    bottom: 25px;
+    right: 25px; }
 
-.splash-bg-elements {
-  position: absolute;
-  top: 0px; }
-
-.splash-title-bg {
+.splash-content {
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  background-size: contain;
-  width: 500px;
-  height: 400px;
-  content: '';
-  mix-blend-mode: overlay; }
+  top: 250px; }
 
 .splash-image-container {
   position: absolute;
@@ -2082,31 +2106,18 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: relative;
-  width: 500px;
-  height: 400px; }
-  .splash-image-container .splash-title {
-    position: absolute;
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%);
-    bottom: 0px;
-    width: 800px;
-    color: white;
-    font-family: "Avenir", sans-serif;
-    font-weight: 400;
-    font-size: 3.0em;
-    margin: 20px 0px 10px 0px;
-    text-align: center;
-    text-transform: uppercase; }
+  margin-top: -40px;
+  margin-bottom: 70px;
+  width: 200px;
+  height: 200px; }
   .splash-image-container .splash-image {
     top: 50%;
     left: 50%;
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
     position: absolute;
-    width: 400px;
-    height: 400px; }
+    width: 200px;
+    height: 300px; }
 
 .conclusion-image-container {
   position: absolute;
@@ -2114,61 +2125,41 @@ body {
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  position: relative;
-  width: 500px;
-  height: 400px; }
-  .conclusion-image-container .conclusion-badge {
-    width: 400px;
-    height: 280px;
-    display: block;
-    top: 50%;
-    left: 50%;
-    -webkit-transform: translate(-50%, -50%);
-    transform: translate(-50%, -50%);
-    position: absolute;
-    top: 45%; }
-  .conclusion-image-container .conclusion-badge-title {
-    position: absolute;
-    display: block;
-    bottom: 0px;
-    left: 50%;
-    margin-left: -200px;
-    width: 400px;
-    height: 85px; }
-    .conclusion-image-container .conclusion-badge-title h1 {
-      width: 600px;
-      position: absolute;
-      left: 50%;
-      -webkit-transform: translateX(-50%);
-      -ms-transform: translateX(-50%);
-      transform: translateX(-50%);
-      font-size: 3.6em;
-      text-align: center;
-      margin-top: 30px;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
-      text-transform: uppercase; }
-  .conclusion-image-container .conclusion-title {
-    position: relative;
-    top: 50px;
-    color: white;
-    font-family: "Avenir", sans-serif;
-    font-size: 36px;
-    margin: 20px 0px 10px 0px;
-    text-align: center;
-    text-transform: uppercase; }
-
-.splash-hr {
-  width: 650px;
-  height: 3px;
-  margin: 20px 0px;
-  position: absolute;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  border: none;
   position: relative; }
+  .conclusion-image-container .conclusion-badge {
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    position: relative;
+    margin: -40px 0px;
+    margin-top: -260px;
+    opacity: 0;
+    transition: .5s opacity; }
+  .conclusion-image-container.show-badge .conclusion-badge {
+    animation: show-badge 2s forwards; }
 
+@-webkit-keyframes show-badge {
+  0% {
+    opacity: 0.0;
+    margin-top: -260px; }
+  50% {
+    opacity: 0.0;
+    margin-top: -40px; }
+  100% {
+    opacity: 1.0;
+    margin-top: -40px; } }
+@keyframes show-badge {
+  0% {
+    opacity: 0.0;
+    margin-top: -260px; }
+  50% {
+    opacity: 0.0;
+    margin-top: -40px; }
+  100% {
+    opacity: 1.0;
+    margin-top: -40px; } }
 .splash-text-container {
   position: absolute;
   left: 50%;
@@ -2176,15 +2167,15 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: relative;
-  width: 650px; }
+  width: 550px; }
   .splash-text-container .popup-title {
     position: relative;
-    color: attr(data-attr);
-    font-family: "Avenir", sans-serif;
-    font-weight: 400;
-    font-size: 22px;
-    margin: 20px 0px 10px 0px; }
+    color: black;
+    font-family: "cf_punkrockshowregular", sans-serif;
+    font-size: 34px;
+    margin-bottom: 20px; }
   .splash-text-container .popup-body {
+    color: black;
     position: relative; }
     .splash-text-container .popup-body p, .splash-text-container .popup-body ul, .splash-text-container .popup-body li, .splash-text-container .popup-body b, .splash-text-container .popup-body a {
       color: inherit;
@@ -2213,7 +2204,6 @@ body {
   background: rgba(0, 0, 0, 0.3); }
 
 .bg-texture {
-  background: url(../assets/images/textures/bg-texture.jpg) repeat-y;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -2221,51 +2211,84 @@ body {
   transform: translateX(-50%);
   position: absolute;
   width: 100vw;
+  height: 100vh;
   max-width: 1500px;
   top: 0px;
-  bottom: 0px;
-  mix-blend-mode: multiply; }
+  bottom: 0px; }
+  .bg-texture img {
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%); }
 
 .module-title {
+  letter-spacing: 5px;
+  max-width: 1500px;
+  width: 100vw;
+  margin: 10px;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 4em;
   position: absolute;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  width: 800px;
-  height: 40px;
-  top: 2%;
   /*&::before {
     position: absolute;
-    background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
-    background-size: contain;
-    width: 402px;
-    height: 253px;
-    top: -110px;
-    //left: -15px;
+    background: url(../assets/images/ui/title-hr.png) no-repeat center bottom;
+    width: 312px;
+    height: 20px;
+    @include horizontal-align;
+    bottom: -30px;
     z-index: -1;
     content: '';
   }*/ }
-  .module-title h1 {
-    text-align: center;
-    font-size: 2.8em;
-    margin: 3px 0px;
-    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.3);
-    text-transform: uppercase; }
 
 #video-view .main-button {
   right: 3%;
   bottom: 3%; }
 
 .video-container {
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  top: 9%;
+  width: 75%;
+  pointer-events: none;
+  box-sizing: border-box; }
+  .video-container video {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border-bottom: 8px solid black; }
+  .video-container:before {
+    content: " ";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: -5px;
+    bottom: -2px;
+    pointer-events: none;
+    background: url(../assets/images/video/video-bg.png) no-repeat;
+    background-size: cover; }
+
+.video-embedded-container {
+  pointer-events: none;
   top: 50%;
   left: 50%;
   -webkit-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   position: absolute;
-  width: 75%; }
-  .video-container video {
-    width: 100%;
-    height: auto;
-    box-sizing: border-box;
-    border: 4px solid #d97cd2; }
+  width: 1000px;
+  height: 563px;
+  pointer-events: none;
+  box-sizing: border-box; }
+  .video-embedded-container:before {
+    content: " ";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    pointer-events: none;
+    background: url(../assets/images/video/video-bg.png) no-repeat; }
