@@ -1,29 +1,31 @@
 <script type="text/template" id="conclusion-template">
 
-    <div class="popup-view splash-view" style="background-color:<%= colors.backgroundColor %>;">
-        <div class="bg-texture"></div>
-
-        <div class="splash-bg-elements bg-<%= modulename %>"></div>
-
-
-
-        <div class="conclusion-image-container">
-            <% if (badge != null) { %>
-            <img class="conclusion-badge" src="assets/images/badges/<%= badge.id %>.png"/>
-            <h1 class="conclusion-badge-title"><%= badge.name %></h1>
-            <% } %>
-            <h1 class="conclusion-title"><%= name %></h1>
-
+    <div class="popup-view splash-view">
+        <div class="bg-texture">
+            <img src="assets/images/textures/<%= colors.backgroundImage %>.jpg" />
         </div>
 
+        <h1 class="module-title"><%= name %></h1>
 
 
-        <hr class="splash-hr" />
-        <div class="splash-text-container ">
-            <h2 class="popup-title"></h2>
-            <div class="popup-body"></div>
+
+
+
+        <div class="splash-content">
+            <div class="content">
+
+                <div class="splash-text-container ">
+                    <h2 class="popup-title"></h2>
+                    <% if (badge != null) { %>
+                    <div class="conclusion-image-container">
+                        <img class="conclusion-badge" src="assets/images/badges/<%= badge.id %>.png"/>
+
+                    </div>
+                    <% } %>
+                    <div class="popup-body"></div>
+                </div>
+            </div>
         </div>
-        <hr class="splash-hr" />
     </div>
 
 </script>

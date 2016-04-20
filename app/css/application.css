@@ -90,9 +90,8 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   font-weight: normal;
   font-style: normal; }
 .overlay-title, .progress-text, .progress-text-completed, .sound-text {
-  color: rgba(255, 255, 255, 0.8);
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
-  font-family: "ostrich_sansheavy", sans-serif;
+  color: rgba(22, 13, 5, 0.8);
+  font-family: "shin_akiba_punxregular", sans-serif;
   text-transform: uppercase; }
 
 html {
@@ -374,7 +373,7 @@ body {
   margin-right: -2px;
   margin-left: 8px;
   text-align: center;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(22, 13, 5, 0.8);
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
   font-family: "Avenir", sans-serif;
   font-size: 1.8em;
@@ -382,9 +381,9 @@ body {
   transform: scale(0.8, 2);
   font-weight: 700; }
   .progress-ibutton:hover {
-    color: white; }
+    color: #160d05; }
   .progress-ibutton.selected {
-    color: #ffff66; }
+    color: rgba(191, 26, 26, 0.8); }
   .progress-ibutton.enabled {
     cursor: pointer; }
 
@@ -682,16 +681,6 @@ body {
   transform: translateX(-50%);
   font-size: 6.2em;
   top: 75px; }
-  .overlay-title .title-icon {
-    width: 45px;
-    height: 45px;
-    background: url(../assets/images/ui/title-icons.png) no-repeat;
-    left: -55px;
-    top: 4px;
-    cursor: default;
-    position: absolute; }
-  .overlay-title .resources-ititle {
-    background-position: 0px -45px; }
 
 .nav-slideout-container {
   position: absolute;
@@ -1093,56 +1082,60 @@ body {
   left: 50%;
   -webkit-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
-  position: absolute; }
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: row wrap;
+  flex-flow: row wrap;
+  justify-content: space-around; }
 #badge-view .badge-holder {
   position: relative;
-  width: 400px;
-  height: 280px;
-  float: left;
-  margin: -10px 0px 0px 0px;
-  -webkit-transform: scale(0.7, 0.7);
-  transform: scale(0.7, 0.7); }
+  width: 275px;
+  height: 275px;
+  margin: 10px;
+  text-align: center; }
   #badge-view .badge-holder .badge-ghost {
     position: absolute;
-    display: block;
-    width: 400px;
-    height: 280px;
-    top: 0px;
     left: 50%;
-    margin-left: -200px;
-    background: url(../assets/images/badges/badge-ghost.png) no-repeat; }
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    display: block;
+    width: 275px;
+    height: 275px;
+    top: 0px; }
   #badge-view .badge-holder .badge {
     position: absolute;
-    display: block;
-    width: 400px;
-    height: 280px;
-    top: 0px;
     left: 50%;
-    margin-left: -200px; }
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    display: block;
+    width: 275px;
+    height: 275px;
+    top: 0px; }
   #badge-view .badge-holder .badge-banner {
-    background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
     position: absolute;
-    display: block;
-    bottom: -100px;
     left: 50%;
-    margin-left: -200px;
-    width: 400px;
-    height: 85px; }
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    display: block;
+    bottom: -15px;
+    width: 275px;
+    height: 45px; }
     #badge-view .badge-holder .badge-banner h1 {
-      font-size: 3.6em;
-      text-align: center;
-      margin-top: 30px;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
-  #badge-view .badge-holder:nth-of-type(2) .badge-banner {
-    background-position: 0 -85px; }
-  #badge-view .badge-holder:nth-of-type(3) .badge-banner {
-    background-position: 0 -170px; }
-  #badge-view .badge-holder:nth-of-type(4) .badge-banner {
-    background-position: 0 -255px; }
-  #badge-view .badge-holder:nth-of-type(5) .badge-banner {
-    background-position: 0 -340px; }
-  #badge-view .badge-holder:nth-of-type(6) .badge-banner {
-    background-position: 0 -425px; }
+      font-family: "shin_akiba_punxregular", sans-serif;
+      padding-top: 2px;
+      font-size: 2.0em;
+      text-transform: uppercase;
+      text-align: center; }
 
 .progress-text {
   font-size: 150px;
@@ -1204,14 +1197,16 @@ body {
   -moz-border-radius: 16px;
   -webkit-border-radius: 16px;
   border-radius: 16px;
-  border: 2px solid rgba(255, 255, 255, 0.4); }
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  text-align: center; }
   .resource-container h2 {
-    font-weight: 800; }
+    font-weight: 800;
+    font-size: 4em; }
   .resource-container li {
     list-style: none;
     line-height: 120%; }
   .resource-container a {
-    color: white;
+    color: black;
     font-size: 20px;
     font-family: "Avenir", sans-serif;
     list-style: none;
@@ -2120,46 +2115,33 @@ body {
     height: 300px; }
 
 .conclusion-image-container {
-  position: absolute;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  position: relative; }
+  position: relative;
+  margin-top: -15px;
+  width: 275px;
+  height: 300px;
+  float: left;
+  display: none; }
   .conclusion-image-container .conclusion-badge {
-    position: absolute;
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%);
-    position: relative;
-    margin: -40px 0px;
-    margin-top: -260px;
-    opacity: 0;
-    transition: .5s opacity; }
-  .conclusion-image-container.show-badge .conclusion-badge {
-    animation: show-badge 2s forwards; }
+    position: relative; }
+  .conclusion-image-container .conclusion-badge-title {
+    font-size: 26px;
+    margin-top: -30px;
+    text-align: center;
+    width: 275px; }
+  .conclusion-image-container.show-badge {
+    animation: show-badge 1s forwards;
+    display: block; }
 
 @-webkit-keyframes show-badge {
   0% {
-    opacity: 0.0;
-    margin-top: -260px; }
-  50% {
-    opacity: 0.0;
-    margin-top: -40px; }
+    opacity: 0.0; }
   100% {
-    opacity: 1.0;
-    margin-top: -40px; } }
+    opacity: 1.0; } }
 @keyframes show-badge {
   0% {
-    opacity: 0.0;
-    margin-top: -260px; }
-  50% {
-    opacity: 0.0;
-    margin-top: -40px; }
+    opacity: 0.0; }
   100% {
-    opacity: 1.0;
-    margin-top: -40px; } }
+    opacity: 1.0; } }
 .splash-text-container {
   position: absolute;
   left: 50%;

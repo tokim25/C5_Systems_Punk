@@ -1,8 +1,8 @@
 {
-    "projectTitle": "The School of Hip Hop: Intro to Products",
-    "projectID": "products",
+    "projectTitle": "The School of Punk: Intro to Systems",
+    "projectID": "systems",
     "version": "Alpha 1.0",
-    "schoolName": "Hip Hop",
+    "schoolName": "Punk",
     "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",

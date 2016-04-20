@@ -108,7 +108,10 @@ define( ["marionette", "app/vent", "text!templates/splashscreens/splash.html", "
             this.setText(textObj);
             if (this.elements.length == 0) {
                 this.ui.continueButton.html('Continue');
-                this.lastScreen();
+                setTimeout(function () {
+                    this.lastScreen();
+                }.bind(this), 500);
+
             }
         },
 

@@ -1,4 +1,4 @@
-#nav-view {
+  #nav-view {
   position: absolute;
   left: 0px;
   top: 0px;
@@ -49,18 +49,7 @@
   @extend %overlay-text;
   font-size: 6.2em;
   top: 75px;
-  & .title-icon {
-    width: 45px;
-    height: 45px;
-    background: url(../assets/images/ui/title-icons.png) no-repeat;
-    left: -55px;
-    top: 4px;
-    cursor: default;
-    position: absolute;
-  }
-  & .resources-ititle {
-    background-position: 0px -45px;
-  }
+
 
 }
 .nav-slideout-container {

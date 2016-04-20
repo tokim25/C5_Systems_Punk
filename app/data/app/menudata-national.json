@@ -47,7 +47,7 @@
                     "title": "Lab: ",
                     "moduleName": "Lab",
                     "path": "interactions/lab/module",
-                    "url": "data/interactions/103/lab.json",
+                    "url": "data/interactions/103/lab_A.json",
                     "badge": {"id":"badge2", "name": "The Scowl & Slouch"},
                     "status": 0,
                     "points": 10
@@ -101,7 +101,7 @@
             "modules": [
                 {
                     "title": "Video: DFP",
-                    "moduleName": "VideoFP",
+                    "moduleName": "VideoDFP",
                     "path": "interactions/video/module",
                     "url": "data/interactions/105/video_dfp.json",
                     "status": 0,
@@ -110,7 +110,7 @@
                 {
                     "title": "Quiz",
                     "moduleName": "Quiz",
-                    "path": "interactions/quiz_race1/module",
+                    "path": "interactions/quiz_graffiti/module",
                     "url": "data/interactions/105/quiz.json",
                     "badge": {"id":"badge4", "name": "The Kaleidoscope"},
                     "status": 0,
