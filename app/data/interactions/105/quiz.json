@@ -7,8 +7,7 @@
         {"id": "hand", "src": "assets/images/quiz/graffiti-hand.png"},
         {"id": "q-bg", "src": "assets/images/quiz/q-bg.png"},
         {"id": "sign", "src": "assets/images/quiz/quiz-sign.png"},
-        {"id": "anarchy-sign-pos", "src": "assets/images/quiz/anarchy-sign-pos.png"},
-        {"id": "anarchy-sign-neg", "src": "assets/images/quiz/anarchy-sign-neg.png"}
+        {"id": "anarchy-sign-pos", "src": "assets/images/quiz/anarchy-sign.png"}
 
     ],
 

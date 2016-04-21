@@ -1,0 +1,100 @@
+#quiz-view {
+  @extend %view;
+
+  & .sign-popup {
+    left: 100px;
+  }
+}
+
+
+
+.quiz-game-container {
+  width: 550px;
+  height: 751px;
+  background: url(../assets/images/quiz/graffiti-hand.png) no-repeat;
+  right: 50%;
+  margin-right: 150px;
+
+  position: absolute;
+
+}
+
+.quiz-qa-container {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  margin-left: -100px;
+  width: 700px;
+  height: 100%;
+  background: url(../assets/images/quiz/q-bg.png) no-repeat;
+  background-size:contain;
+
+  & .quiz-question-box{
+    position: absolute;
+    top: 100px;
+    left: 75px;
+
+
+
+    & .quiz-q {
+      position: absolute;
+      color: black;
+      font-family: $font-h2;
+      font-size: 50px;
+      font-weight: 600;
+      top: 8px;
+    }
+    & .content {
+      position: absolute;
+      margin-left: 45px;
+      width: 400px;
+      color: black;
+      font-family: $font-body;
+      //font-weight: bold;
+      font-size: 1.8em;
+      font-weight: 400;
+    }
+  }
+
+}
+
+.quiz-answer-box {
+  width: 700px;
+  margin-left: 20px;
+  @include horizontal-align;
+  & .content {
+    width: 700px;
+  }
+
+  & .quiz-answer-choice {
+    position: relative;
+    width: 325px;
+    margin: 0 25px 15px 0;
+    text-align: left;
+    float: left;
+    font-size: 32px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    &.selected {
+      text-shadow: 1px 1px 4px rgba(255,255,255,0.9);
+    }
+    &:hover {
+      text-shadow: 1px 1px 4px rgba(255,255,255,0.9);
+    }
+
+    &.disabled {
+      opacity: 0.4 !important;
+
+      cursor: default;
+    }
+
+
+  }
+
+}
+
+.quiz-answer-choice.proto {
+  display: none;
+}

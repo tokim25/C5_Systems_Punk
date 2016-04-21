@@ -2,65 +2,121 @@
     "name": "Resources",
     "groups": [
         {
-            "label": "Third Party Served",
+            "label": "Training Resources",
             "role": "all",
             "links": [
                 {
                     "type": "link",
-                    "text": "Pandora Advertising Product Specs",
-                    "url": "http://advertising.pandora.com/products-specs/"
+                    "text": "Salesforce (Training environment)",
+                    "url": "https://app.onelogin.com/client/apps/select/31518276"
                 },
                 {
                     "type": "link",
-                    "text": "Creative Specs Wiki Page",
-                    "url": "https://wiki.savagebeast.com/display/SALESOPS/Creative+Specs"
+                    "text": "Slingshot (Training environment)",
+                    "url": "http://training-sling1-slingshot:7001/slingshot/seller"
                 },
                 {
                     "type": "link",
-                    "text": "Creative Asset Specifications",
-                    "url": "https://wiki.savagebeast.com/display/CS/Creative+Asset+Specs"
-                },
-                {
-                    "type": "link",
-                    "text": "Third Party Vendor Acceptance Matrix",
-                    "url": "https://wiki.savagebeast.com/display/SALESOPS/3rd+Party+Vendor+Acceptance+Matrix"
-                },
-                {
-                    "type": "link",
-                    "text": "Product Guides",
-                    "url": "https://pandora.my.salesforce.com/sfc/#search?searchPageNum=0&searchTerm=product%20guide&shepherdToken=VmpFPSxNakF4TlMwd055MHlPVlF4T0RveU5Ub3lPUzR4TVRkYSxwRFFOLE9XUmlPREl4&searchExtensions=%5B%5D&searchWorkspaceIds=%5B%5D&searchLanguageFilters=%5B%5D&searchCreatorIds=%5B%5D&searchTags=%5B%5D&resultsListType=s&searchRefreshFacets=false"
+                    "text": "JIRA (Training environment)",
+                    "url": "https://jira-stage.savagebeast.com/jira/secure/Dashboard.jspa"
                 }
             ]
         },
         {
-            "label": "YieldMax Pricing Guidance Tool",
-            "role": ["performance"],
-            "links": [
-                {
-                    "type": "link",
-                    "text": "YieldMax Pricing Guidance Tool",
-                    "url": "https://sv5-tableauqa-1.savagebeast.com/views/PricingGuide_YieldMax/NEWImpressionDistribution?:embed=y&:display_count=no"
-                },
-                {
-                    "type": "link",
-                    "text": "YieldMax Pricing Guidance document",
-                    "url": "https://docs.google.com/spreadsheets/d/1TNr88VNf_sWxQhhEqjwRAAVEE4oxToJjafGDx8uSdOs/edit#gid=2112918301&vpid=A1"
-                },
-                {
-                    "type": "link",
-                    "text": "PYM's policies for performance campaigns",
-                    "url": "https://pandora.my.salesforce.com/06940000001cZjs"
-                }
-            ]
-        },
-        {
-            "label": "Advertiser Objectives Matrix",
+            "label": "Interanl Resources",
             "role": "all",
             "links": [
                 {
                     "type": "link",
-                    "text": "Using the Advertiser Objectives Matrix and Marketing Funnel",
-                    "url": "https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026kLr"
+                    "text": "Slingshot (Live environment)",
+                    "url": "http://slingsh...ngshot/seller"
+                },
+                {
+                    "type": "link",
+                    "text": "Avails Tool",
+                    "url": "http://slingshot.savagebeast.com/slingshot/forecast"
+                },
+                {
+                    "type": "link",
+                    "text": "The Kraken",
+                    "url": "http://adops.savagebeast.com:9001/adops/stations/index.jsp"
+                },
+                {
+                    "type": "link",
+                    "text": "Campaign Insights",
+                    "url": "https://insights.savagebeast.com/"
+                },
+                {
+                    "type": "link",
+                    "text": "Audience Insights",
+                    "url": "http://adops:9001/adops/insights/login.jsp?lo=1&ptc=&dest=%2Fadops%2Finsights%2Findex.jsp"
+                },
+                {
+                    "type": "link",
+                    "text": "User Engagement Tool",
+                    "url": "https://sv5-tableauqa-1.savagebeast.com/views/UserEngagementTool/Daily"
+                },
+                {
+                    "type": "link",
+                    "text": "Segmented Market Reach Tool",
+                    "url": "https://tableau.savagebeast.com/t/MarketResearch/views/MarketReachToolSegmented_0/DMADashboard#1"
+                }
+            ]
+        },
+        {
+            "label": "External Resources",
+            "role": "all",
+            "links": [
+                {
+                    "type": "link",
+                    "text": "Salesforce (Live environment)",
+                    "url": "https://app.onelogin.com/client/apps/select/48391158"
+                },
+                {
+                    "type": "link",
+                    "text": "DFP",
+                    "url": "https://app.onelogin.com/client/apps/select/60457400"
+                },
+                {
+                    "type": "link",
+                    "text": "YieldEx",
+                    "url": "http://pandora.yieldex.com/"
+                },
+                {
+                    "type": "link",
+                    "text": "JIRA (Live environment)",
+                    "url": "https://jira.savagebeast.com/jira/secure/Dashboard.jspa"
+                },
+                {
+                    "type": "link",
+                    "text": "Ad-Juster",
+                    "url": "https://app.onelogin.com/client/apps/select/60457404"
+                }
+            ]
+        },
+        {
+            "label": "Wiki Resources",
+            "role": "all",
+            "links": [
+                {
+                    "type": "link",
+                    "text": "Pandora Wiki",
+                    "url": "https://wiki.savagebeast.com/"
+                },
+                {
+                    "type": "link",
+                    "text": "Slingshot Tracker Wiki Page",
+                    "url": "https://wiki.savagebeast.com/pages/viewpage.action?pageId=37983913"
+                },
+                {
+                    "type": "link",
+                    "text": "Sales Research Tools Wiki Page",
+                    "url": "https://wiki.savagebeast.com/display/sr/Sales+Research+Tools"
+                },
+                {
+                    "type": "link",
+                    "text": "System Business Analysts Wiki Page",
+                    "url": "https://wiki.savagebeast.com/display/SALESOPS/Rev+Ops+BA+Umbrella+Projects?&pagepropertiesreport.serverrender"
                 }
             ]
         }

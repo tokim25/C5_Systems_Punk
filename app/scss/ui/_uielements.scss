@@ -27,29 +27,7 @@
   }
 }
 
-.module-title {
-  letter-spacing: 5px;
-  max-width: $max-width;
-  width: 100vw;
-  margin: 10px;
-  text-align: center;
-  color: rgba(0,0,0,0.8);
-  font-size: 4em;
-  position: absolute;
-  @extend %unselectable;
 
-  /*&::before {
-    position: absolute;
-    background: url(../assets/images/ui/title-hr.png) no-repeat center bottom;
-    width: 312px;
-    height: 20px;
-    @include horizontal-align;
-    bottom: -30px;
-    z-index: -1;
-    content: '';
-  }*/
-
-}
 
 .unselectable {
   @extend %unselectable;

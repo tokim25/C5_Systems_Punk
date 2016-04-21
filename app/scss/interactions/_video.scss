@@ -18,7 +18,7 @@
     width: 100%;
     height: auto;
     box-sizing: border-box;
-    border-bottom: 8px solid black;
+    //border-bottom: 8px solid black;
   }
 
   box-sizing: border-box;
@@ -27,11 +27,19 @@
     position: absolute;
     top: 0px;
     left: 0px;
-    right: -5px;
-    bottom: -2px;
+    right: 0px;
+    bottom: 0px;
     pointer-events: none;
-    background: url(../assets/images/video/video-bg.png) no-repeat;
-    background-size: cover;
+
+  }
+
+  &.vid-1152:before {
+    background: url(../assets/images/video/video-bg-1152.png) no-repeat;
+    background-size: 100% 100%;
+  }
+  &.vid-1280:before {
+    background: url(../assets/images/video/video-bg-1280.png) no-repeat;
+    background-size: 100% 100%;
   }
 
 }

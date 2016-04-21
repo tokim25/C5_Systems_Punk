@@ -44,6 +44,50 @@
   }
 }
 
+.sign-popup {
+  background: url(../assets/images/quiz/quiz-sign.png) no-repeat;
+  width: 750px;
+  height: 832px;
+  position: absolute;
+  & .content {
+    position: absolute;
+    left: 100px;
+    top: 175px;
+    width: 475px;
+    & p {
+      font-size: 20px;
+    }
+    & h1 {
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+  }
+  & .popup-button {
+    position: absolute;
+    top: 420px;
+    right: 135px;
+    width: auto;
+    background-image: none;
+    font-family: $font-button;
+    font-size: 34px;
+    color: #39261c;
+  }
+  &::before {
+    position: absolute;
+    width: 125px;
+    height: 137px;
+    background: url(../assets/images/quiz/anarchy-sign.png) no-repeat;
+    right: 120px;
+    top: 120px;
+    content: '';
+  }
+  &.incorrect::before {
+    background-position: 0px -137px;
+
+  }
+}
+
 
 
 

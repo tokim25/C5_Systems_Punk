@@ -1,7 +1,9 @@
 {
     "name": "Preloads",
     "assetManifest": [
-        {"id": "loop_menu", "src": "assets/sounds/loops/loopPlaceholder.mp3"}
+        {"id": "loop_menu", "src": "assets/sounds/loops/loopPlaceholder.mp3"},
+        {"id": "vid-bg1", "src": "assets/images/video/video-bg-1280.png"},
+        {"id": "vid-bg2", "src": "assets/images/video/video-bg-1152.png"}
     ],
     "modulename": "preloads"
 }

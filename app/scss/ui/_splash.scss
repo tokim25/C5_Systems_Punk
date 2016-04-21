@@ -1,6 +1,7 @@
 .splash-view {
   @extend %view;
   position: absolute;
+  top: 0px;
   & .popup-button {
     position: absolute;
     bottom: 25px;

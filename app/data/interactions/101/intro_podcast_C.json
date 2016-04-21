@@ -19,5 +19,7 @@
         "onscreenDirections": ""
     },
 
+    "videoClass": "vid-1280",
+
     "videoPath": "assets/videos/intropodcast_C"
 }

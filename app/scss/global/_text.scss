@@ -34,6 +34,14 @@
 }
 
 
+@font-face {
+  font-family: 'belligerent_madnessregular';
+  src: url('../assets/fonts/belligerent-webfont.woff') format('woff'),
+  url('../assets/fonts/belligerent-webfont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+
+}
 
 
 @font-face {
@@ -90,6 +98,31 @@ h1 {
   font-weight: 700;
   margin: 10px 0px;
   color: black;
+
+}
+
+.module-title {
+  //letter-spacing: 5px;
+  //text-transform: uppercase;
+  max-width: $max-width;
+  width: 100vw;
+  margin: 10px;
+  text-align: center;
+  color: rgba(0,0,0,0.8);
+  font-size: 4em;
+  position: absolute;
+  @extend %unselectable;
+
+  /*&::before {
+    position: absolute;
+    background: url(../assets/images/ui/title-hr.png) no-repeat center bottom;
+    width: 312px;
+    height: 20px;
+    @include horizontal-align;
+    bottom: -30px;
+    z-index: -1;
+    content: '';
+  }*/
 
 }
 

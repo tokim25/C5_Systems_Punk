@@ -75,6 +75,11 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   font-weight: normal;
   font-style: normal; }
 @font-face {
+  font-family: 'belligerent_madnessregular';
+  src: url("../assets/fonts/belligerent-webfont.woff") format("woff"), url("../assets/fonts/belligerent-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
   font-family: 'vtks_rashregular';
   src: url("../assets/fonts/vtks_rash-webfont.woff2") format("woff2"), url("../assets/fonts/vtks_rash-webfont.woff") format("woff"), url("../assets/fonts/vtks_rash-webfont.ttf") format("truetype");
   font-weight: normal;
@@ -110,6 +115,25 @@ h1 {
   font-weight: 700;
   margin: 10px 0px;
   color: black; }
+
+.module-title {
+  max-width: 1500px;
+  width: 100vw;
+  margin: 10px;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 4em;
+  position: absolute;
+  /*&::before {
+    position: absolute;
+    background: url(../assets/images/ui/title-hr.png) no-repeat center bottom;
+    width: 312px;
+    height: 20px;
+    @include horizontal-align;
+    bottom: -30px;
+    z-index: -1;
+    content: '';
+  }*/ }
 
 h2 {
   font-family: "cf_punkrockshowregular", sans-serif;
@@ -190,7 +214,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, #video-view {
+.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, #video-view, #quiz-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -797,42 +821,42 @@ body {
   position: absolute;
   width: 350px;
   top: 100px;
-  left: 50%;
+  right: 55%;
   margin-left: 0px; }
 
 #menu-dev-container1 {
   position: absolute;
   width: 400px;
-  top: 400px;
-  left: 50%;
+  top: 200px;
+  right: 55%;
   margin-left: 0px; }
 
 #menu-dev-container2 {
   position: absolute;
   width: 400px;
-  top: 800px;
-  left: 50%;
+  top: 300px;
+  right: 55%;
   margin-left: 0px; }
 
 #menu-dev-container3 {
   position: absolute;
   width: 400px;
-  top: 1200px;
-  left: 50%;
+  top: 450px;
+  right: 55%;
   margin-left: 0px; }
 
 #menu-dev-container4 {
   position: absolute;
   width: 400px;
-  top: 1600px;
-  left: 50%;
+  top: 700px;
+  right: 55%;
   margin-left: 0px; }
 
 #menu-dev-container5 {
   position: absolute;
   width: 400px;
-  top: 2000px;
-  left: 50%;
+  top: 800px;
+  right: 55%;
   margin-left: 0px; }
 
 .menu-button {
@@ -2079,8 +2103,45 @@ body {
     color: black;
     font-size: 1.8em; }
 
-.splash-view {
+.sign-popup {
+  background: url(../assets/images/quiz/quiz-sign.png) no-repeat;
+  width: 750px;
+  height: 832px;
   position: absolute; }
+  .sign-popup .content {
+    position: absolute;
+    left: 100px;
+    top: 175px;
+    width: 475px; }
+    .sign-popup .content p {
+      font-size: 20px; }
+    .sign-popup .content h1 {
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 30px; }
+  .sign-popup .popup-button {
+    position: absolute;
+    top: 420px;
+    right: 135px;
+    width: auto;
+    background-image: none;
+    font-family: "vtks_rashregular", sans-serif;
+    font-size: 34px;
+    color: #39261c; }
+  .sign-popup::before {
+    position: absolute;
+    width: 125px;
+    height: 137px;
+    background: url(../assets/images/quiz/anarchy-sign.png) no-repeat;
+    right: 120px;
+    top: 120px;
+    content: ''; }
+  .sign-popup.incorrect::before {
+    background-position: 0px -137px; }
+
+.splash-view {
+  position: absolute;
+  top: 0px; }
   .splash-view .popup-button {
     position: absolute;
     bottom: 25px;
@@ -2204,26 +2265,6 @@ body {
     -ms-transform: translateX(-50%);
     transform: translateX(-50%); }
 
-.module-title {
-  letter-spacing: 5px;
-  max-width: 1500px;
-  width: 100vw;
-  margin: 10px;
-  text-align: center;
-  color: rgba(0, 0, 0, 0.8);
-  font-size: 4em;
-  position: absolute;
-  /*&::before {
-    position: absolute;
-    background: url(../assets/images/ui/title-hr.png) no-repeat center bottom;
-    width: 312px;
-    height: 20px;
-    @include horizontal-align;
-    bottom: -30px;
-    z-index: -1;
-    content: '';
-  }*/ }
-
 #video-view .main-button {
   right: 3%;
   bottom: 3%; }
@@ -2241,18 +2282,21 @@ body {
   .video-container video {
     width: 100%;
     height: auto;
-    box-sizing: border-box;
-    border-bottom: 8px solid black; }
+    box-sizing: border-box; }
   .video-container:before {
     content: " ";
     position: absolute;
     top: 0px;
     left: 0px;
-    right: -5px;
-    bottom: -2px;
-    pointer-events: none;
-    background: url(../assets/images/video/video-bg.png) no-repeat;
-    background-size: cover; }
+    right: 0px;
+    bottom: 0px;
+    pointer-events: none; }
+  .video-container.vid-1152:before {
+    background: url(../assets/images/video/video-bg-1152.png) no-repeat;
+    background-size: 100% 100%; }
+  .video-container.vid-1280:before {
+    background: url(../assets/images/video/video-bg-1280.png) no-repeat;
+    background-size: 100% 100%; }
 
 .video-embedded-container {
   pointer-events: none;
@@ -2274,3 +2318,73 @@ body {
     bottom: 0px;
     pointer-events: none;
     background: url(../assets/images/video/video-bg.png) no-repeat; }
+
+#quiz-view .sign-popup {
+  left: 100px; }
+
+.quiz-game-container {
+  width: 550px;
+  height: 751px;
+  background: url(../assets/images/quiz/graffiti-hand.png) no-repeat;
+  right: 50%;
+  margin-right: 150px;
+  position: absolute; }
+
+.quiz-qa-container {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  margin-left: -100px;
+  width: 700px;
+  height: 100%;
+  background: url(../assets/images/quiz/q-bg.png) no-repeat;
+  background-size: contain; }
+  .quiz-qa-container .quiz-question-box {
+    position: absolute;
+    top: 100px;
+    left: 75px; }
+    .quiz-qa-container .quiz-question-box .quiz-q {
+      position: absolute;
+      color: black;
+      font-family: "cf_punkrockshowregular", sans-serif;
+      font-size: 50px;
+      font-weight: 600;
+      top: 8px; }
+    .quiz-qa-container .quiz-question-box .content {
+      position: absolute;
+      margin-left: 45px;
+      width: 400px;
+      color: black;
+      font-family: "Avenir", sans-serif;
+      font-size: 1.8em;
+      font-weight: 400; }
+
+.quiz-answer-box {
+  width: 700px;
+  margin-left: 20px;
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%); }
+  .quiz-answer-box .content {
+    width: 700px; }
+  .quiz-answer-box .quiz-answer-choice {
+    position: relative;
+    width: 325px;
+    margin: 0 25px 15px 0;
+    text-align: left;
+    float: left;
+    font-size: 32px;
+    letter-spacing: 1px;
+    cursor: pointer; }
+    .quiz-answer-box .quiz-answer-choice.selected {
+      text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.9); }
+    .quiz-answer-box .quiz-answer-choice:hover {
+      text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.9); }
+    .quiz-answer-box .quiz-answer-choice.disabled {
+      opacity: 0.4 !important;
+      cursor: default; }
+
+.quiz-answer-choice.proto {
+  display: none; }

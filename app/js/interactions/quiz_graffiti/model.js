@@ -67,6 +67,10 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         },
 
+        getPercent: function () {
+            return (this.curIndex + 1) / this.get('questions').length * 100;
+        },
+
         updateChoice: function (index) {
             this.curChoice = this.curQuestion.choices[index];
         },

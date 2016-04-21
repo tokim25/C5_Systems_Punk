@@ -118,7 +118,7 @@
                 {
                     "title": "Quiz",
                     "moduleName": "Quiz",
-                    "path": "interactions/quiz_race1/module",
+                    "path": "interactions/quiz_graffiti/module",
                     "url": "data/interactions/105/quiz.json",
                     "badge": {"id":"badge4", "name": "The Kaleidoscope"},
                     "status": 0,

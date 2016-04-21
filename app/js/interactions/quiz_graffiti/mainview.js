@@ -19,6 +19,7 @@ define([
             splashContainer: '.splash-container',
             conclusionContainer: '.conclusion-container',
             feedbackContainer: '.quiz-feedback-box',
+            graffiti: '.quiz-game-container',
             scenarioBox: '.quiz-scenario-container',
             questionBox: '.quiz-question-box',
             answerBox: '.quiz-answer-box',
@@ -77,7 +78,7 @@ define([
             }
             this.splash = new Splash({model: new Backbone.Model(splashObj)});
             this.ui.splashContainer.append(this.splash.render().el);
-            this.listenTo(this.splash, 'splash:complete', this.showPlayers);
+            this.listenTo(this.splash, 'splash:complete', this.startInteraction);
 
 
             if (this.model.get('text').conclusion != undefined) {
@@ -98,7 +99,6 @@ define([
             }
 
             this.ui.scrim.hide();
-            this.ui.playerSelector.hide();
 
             this.constructInteraction();
 
@@ -106,53 +106,32 @@ define([
 
             TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
             TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
-            TweenMax.set(this.finalFeedback.$el.find('.popup-view'), {autoAlpha: 0.0});
+            TweenMax.set(this.finalFeedback.$el.find('.popup-view'), {top: '100%'});
 
             this.splash.$el.show();
         },
 
-        showPlayers: function () {
-            var $textbox = this.splash.$el.find('.splash-text-container'),
-                $button = this.splash.$el.find('.popup-button');
-
-            this.listenToOnce(this.splash, 'splash:complete', this.startInteraction);
-
-            $button.html('Continue');
-            $textbox.fadeOut(function () {
-                $textbox.replaceWith(this.ui.playerSelector);
-                this.ui.playerSelector.fadeIn();
-            }.bind(this));
-        },
 
         startInteraction: function () {
             this.splash.$el.fadeOut();
 
             this.feedback.$el.show();
             this.finalFeedback.$el.show();
-            TweenMax.set(this.feedback.$el.find('.popup-view'), { autoAlpha: 0.0});
+            TweenMax.set(this.feedback.$el.find('.popup-view'), { top: '100%'});
 
             TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
             TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 1.0});
 
             this.model.reinitialize();
-            this.resetAnimation();
 
             this.model.nextQuestion(1);
 
             this.trigger('mainview:activity-start');
-
-
-
-            this.startAnimation();
-
-            setTimeout(function () {
-                this.soundPlayer.playLoop('interaction_103');
-               this.sketching = false;
-            }.bind(this), 3000);
         },
 
         onModelUpdate: function () {
-            var curQuestion = this.model.curQuestion,
+            var letters = ["a", "b", "c", "d"],
+                curQuestion = this.model.curQuestion,
                 $questionDiv = this.ui.questionBox.find('.content'),
                 $answerDiv = this.ui.answerBox.find('.content'),
                 $proto = this.$('.proto'),
@@ -163,8 +142,7 @@ define([
             _.each(curQuestion.choices, function (choice, index) {
                 $choice = $proto.clone();
                 $choice.removeClass('proto');
-                $content = $choice.find('.content');
-                $content.html(choice.text)
+                $choice.html(letters[index] + ' ' + choice.text)
                 $choice.data('choice', choice);
                 $choice.data('index', index);
                 $answerDiv.append($choice);
@@ -176,16 +154,16 @@ define([
 
             setTimeout(function () {
                 TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
-                var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top;
+                var heightOffset = 320;
                 TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
 
                 //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
                 TweenMax.set(this.ui.answerChoice, {autoAlpha: 1.0});
-                this.$('.quiz-answer-choice li').each(function () {
+                this.$('.quiz-answer-choice').each(function () {
                     maxHeight = Math.max(maxHeight, $(this).height());
                 });
 
-                this.$('.quiz-answer-choice li').height(maxHeight);
+                this.$('.quiz-answer-choice').height(maxHeight);
 
                 TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
 
@@ -205,7 +183,7 @@ define([
                 choice = $choice.data('choice'),
                 index = $choice.data('index'),
                 feedbackObj = {
-                    header: '<h2>' + choice.feedback.title + '</h2>',
+                    header: choice.feedback.title,
                     body: '<p>' + choice.feedback.body + '</p>'
                 };
 
@@ -233,8 +211,10 @@ define([
 
             this.hideFeedback(0);
 
+            var bgOffset = this.model.getPercent();
+            this.ui.graffiti.css('backgroundPosition', bgOffset + '% 0%')
+
             if(this.model.isCorrect()) {
-                this.animateMe();
                 TweenMax.to(this.ui.questionBox, 0.5, {delay: 0.3, autoAlpha: 0.0});
                 TweenMax.staggerTo('.quiz-answer-choice', 0.5, {autoAlpha: 0.0}, 0.2);
                 setTimeout(function () {
@@ -253,9 +233,9 @@ define([
             var correct = this.model.isCorrect(),
                 $popup = this.feedback.$el.find('.popup-view');
 
-            TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0});
-            TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
-            TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 0.0});
+            TweenMax.to($popup, 0.5, {delay:delay, top: '5%'});
+            //TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
+            //TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 0.0});
 
             setTimeout(function () {
                 vent.trigger('play_sfx', 'marquee');
@@ -276,10 +256,10 @@ define([
             
             delay = delay || 0;
 
-            TweenMax.to(this.feedback.$el.find('.popup-view'), 0.5, {delay:delay, autoAlpha: 0.0});
+            TweenMax.to(this.feedback.$el.find('.popup-view'), 0.5, {delay:delay, top: '100%'});
 
-            TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 1.0});
-            TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 1.0});
+            //TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 1.0});
+            //TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 1.0});
 
             this.ui.scrim.fadeOut(300);
         },
@@ -301,7 +281,7 @@ define([
                 $popup.removeClass('correct').addClass('incorrect');
             }
 
-            TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0});
+            TweenMax.to($popup, 0.5, {delay:delay, top: '5%'});
 
             TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
             TweenMax.to(this.ui.answerBox, 0.5, {autoAlpha: 0.0});
@@ -312,7 +292,7 @@ define([
 
             delay = delay || 0;
 
-            TweenMax.to(this.finalFeedback.$el.find('.popup-view'), 0.5, {delay:delay, autoAlpha: 0.0})
+            TweenMax.to(this.finalFeedback.$el.find('.popup-view'), 0.5, {delay:delay, top: '100%'})
 
             this.ui.scrim.fadeOut(300);
         },
