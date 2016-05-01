@@ -7,17 +7,17 @@
             "links": [
                 {
                     "type": "link",
-                    "text": "Salesforce (Training environment)",
+                    "text": "<span class='resource-bullet'>.  </span>Salesforce (Training environment)",
                     "url": "https://app.onelogin.com/client/apps/select/31518276"
                 },
                 {
                     "type": "link",
-                    "text": "Slingshot (Training environment)",
+                    "text": "<span class='resource-bullet'>.  </span>Slingshot (Training environment)",
                     "url": "http://training-sling1-slingshot:7001/slingshot/seller"
                 },
                 {
                     "type": "link",
-                    "text": "JIRA (Training environment)",
+                    "text": "<span class='resource-bullet'>.  </span>JIRA (Training environment)",
                     "url": "https://jira-stage.savagebeast.com/jira/secure/Dashboard.jspa"
                 }
             ]
@@ -28,37 +28,37 @@
             "links": [
                 {
                     "type": "link",
-                    "text": "Slingshot (Live environment)",
+                    "text": "<span class='resource-bullet'>.  </span>Slingshot (Live environment)",
                     "url": "http://slingsh...ngshot/seller"
                 },
                 {
                     "type": "link",
-                    "text": "Avails Tool",
+                    "text": "<span class='resource-bullet'>.  </span>Avails Tool",
                     "url": "http://slingshot.savagebeast.com/slingshot/forecast"
                 },
                 {
                     "type": "link",
-                    "text": "The Kraken",
+                    "text": "<span class='resource-bullet'>.  </span>The Kraken",
                     "url": "http://adops.savagebeast.com:9001/adops/stations/index.jsp"
                 },
                 {
                     "type": "link",
-                    "text": "Campaign Insights",
+                    "text": "<span class='resource-bullet'>.  </span>Campaign Insights",
                     "url": "https://insights.savagebeast.com/"
                 },
                 {
                     "type": "link",
-                    "text": "Audience Insights",
+                    "text": "<span class='resource-bullet'>.  </span>Audience Insights",
                     "url": "http://adops:9001/adops/insights/login.jsp?lo=1&ptc=&dest=%2Fadops%2Finsights%2Findex.jsp"
                 },
                 {
                     "type": "link",
-                    "text": "User Engagement Tool",
+                    "text": "<span class='resource-bullet'>.  </span>User Engagement Tool",
                     "url": "https://sv5-tableauqa-1.savagebeast.com/views/UserEngagementTool/Daily"
                 },
                 {
                     "type": "link",
-                    "text": "Segmented Market Reach Tool",
+                    "text": "<span class='resource-bullet'>.  </span>Segmented Market Reach Tool",
                     "url": "https://tableau.savagebeast.com/t/MarketResearch/views/MarketReachToolSegmented_0/DMADashboard#1"
                 }
             ]
@@ -69,27 +69,27 @@
             "links": [
                 {
                     "type": "link",
-                    "text": "Salesforce (Live environment)",
+                    "text": "<span class='resource-bullet'>.  </span>Salesforce (Live environment)",
                     "url": "https://app.onelogin.com/client/apps/select/48391158"
                 },
                 {
                     "type": "link",
-                    "text": "DFP",
+                    "text": "<span class='resource-bullet'>.  </span>DFP",
                     "url": "https://app.onelogin.com/client/apps/select/60457400"
                 },
                 {
                     "type": "link",
-                    "text": "YieldEx",
+                    "text": "<span class='resource-bullet'>.  </span>YieldEx",
                     "url": "http://pandora.yieldex.com/"
                 },
                 {
                     "type": "link",
-                    "text": "JIRA (Live environment)",
+                    "text": "<span class='resource-bullet'>.  </span>JIRA (Live environment)",
                     "url": "https://jira.savagebeast.com/jira/secure/Dashboard.jspa"
                 },
                 {
                     "type": "link",
-                    "text": "Ad-Juster",
+                    "text": "<span class='resource-bullet'>.  </span>Ad-Juster",
                     "url": "https://app.onelogin.com/client/apps/select/60457404"
                 }
             ]
@@ -100,22 +100,22 @@
             "links": [
                 {
                     "type": "link",
-                    "text": "Pandora Wiki",
+                    "text": "<span class='resource-bullet'>.  </span>Pandora Wiki",
                     "url": "https://wiki.savagebeast.com/"
                 },
                 {
                     "type": "link",
-                    "text": "Slingshot Tracker Wiki Page",
+                    "text": "<span class='resource-bullet'>.  </span>Slingshot Tracker Wiki Page",
                     "url": "https://wiki.savagebeast.com/pages/viewpage.action?pageId=37983913"
                 },
                 {
                     "type": "link",
-                    "text": "Sales Research Tools Wiki Page",
+                    "text": "<span class='resource-bullet'>.  </span>Sales Research Tools Wiki Page",
                     "url": "https://wiki.savagebeast.com/display/sr/Sales+Research+Tools"
                 },
                 {
                     "type": "link",
-                    "text": "System Business Analysts Wiki Page",
+                    "text": "<span class='resource-bullet'>.  </span>System Business Analysts Wiki Page",
                     "url": "https://wiki.savagebeast.com/display/SALESOPS/Rev+Ops+BA+Umbrella+Projects?&pagepropertiesreport.serverrender"
                 }
             ]

@@ -8,7 +8,8 @@
         {"id": "intro-record-light", "src": "assets/images/intro/intro-record-light.png"},
         {"id": "intro-record", "src": "assets/images/intro/intro-record.png"},
         {"id": "intro-record-bg", "src": "assets/images/intro/intro-record-bg.png"},
-        {"id": "intro-record-arm", "src": "assets/images/intro/intro-record-arm.png"}
+        {"id": "intro-record-arm", "src": "assets/images/intro/intro-record-arm.png"},
+        {"id": "intro-record-knob", "src": "assets/images/intro/intro-record-knob.png"}
     ],
 
     "modulename": "intro",
@@ -17,7 +18,7 @@
         "backgroundColor": "#683c7c"
     },
 
-    "roleChooserLabel": "Enter your name and select your role.",
+    "roleChooserLabel": "Enter your name\nand select your role.",
 
     "elements": [
 
@@ -41,7 +42,8 @@
                 "height": "241px",
                 "position": "relative",
                 "margin": "0px auto",
-                "top": "100px"
+                "top": "100px",
+                "mixBlendMode": "color-burn"
             }
         },
 
@@ -58,10 +60,11 @@
             "el": "<img src='assets/images/intro/intro-record-bg.png'/>",
             "props": {
                 "top": "50%",
-                "marginTop": "-130px",
-                "width": "790px",
-                "marginLeft": "-395px",
-                "left": "50%"
+                "marginTop": "-150px",
+                "width": "968px",
+                "marginLeft": "-325px",
+                "left": "50%",
+                "mixBlendMode": "overlay"
             }
         },
         {
@@ -69,9 +72,9 @@
             "el": "<div><img id='img-intro-record-disc' src='assets/images/intro/intro-record.png'/><img src='assets/images/intro/intro-record-light.png'/></div>",
             "props": {
                 "top": "50%",
-                "marginTop": "-180px",
-                "width": "900px",
-                "marginLeft": "-450px",
+                "marginTop": "-150px",
+                "width": "515",
+                "marginLeft": "-270px",
                 "left": "50%"
             }
         },
@@ -81,7 +84,18 @@
             "props": {
                 "top": "50%",
                 "marginTop": "-180px",
-                "marginLeft": "250px",
+                "marginLeft": "200px",
+                "left": "50%"
+            }
+        },
+        {
+            "id": "img-intro-record-knob",
+            "el": "<img src='assets/images/intro/intro-record-knob.png'/>",
+            "props": {
+                "top": "50%",
+                "marginTop": "-130px",
+                "width": "968px",
+                "marginLeft": "-215px",
                 "left": "50%"
             }
         },
@@ -91,7 +105,9 @@
             "props": {
                 "right": "25px",
                 "marginRight": "0px",
-                "top": "25px"
+                "top": "25px",
+                "mixBlendMode": "colorBurn",
+                "opacity": "0.85"
             }
         },
 
@@ -102,7 +118,9 @@
                 "bottom": "150px",
                 "left": "50%",
                 "marginLeft": "-112px",
-                "scale": 1.4
+                "scale": 1.4,
+                "mixBlendMode": "colorBurn",
+                "opacity": "0.85"
             }
         },
         {
@@ -182,7 +200,6 @@
             "type": "to",
             "duration": 0.6,
             "props": {
-                "alpha": 0.4,
                 "scale": 1,
                 "ease": "Back.easeOut",
                 "y": "-=100"
@@ -201,9 +218,9 @@
                 "ease": "Quad.easeIn"
             },
             "props2": {
+                "alpha": 1.0,
                 "scaleY": 1.5,
                 "scaleX": 1.5,
-                "alpha": 0.7,
                 "transformOrigin": "center center",
                 "ease": "Quad.easeIn"
             }
@@ -215,7 +232,6 @@
             "duration": 0.5,
             "props": {
                 "scale": 1,
-                "alpha": 1,
                 "transformOrigin": "center center",
                 "ease": "Elastic.easeOut"
             }
@@ -250,7 +266,7 @@
                     "props": {
                         "scale": 0.5,
                         "ease": "Circ.easeOut",
-                        "y": "-=60"
+                        "y": "-=80"
                     }
 
                 },
@@ -261,7 +277,7 @@
                     "props": {
                         "scale": 0.7,
                         "ease": "Circ.easeOut",
-                        "y": "-=140"
+                        "y": "-=150"
                     }
                 },
                 {
@@ -270,7 +286,6 @@
                     "duration": 0.5,
                     "props": {
                         "scale": 0.5,
-                        "alpha": 0.7,
                         "transformOrigin": "center center",
 
                         "ease": "Circ.easeOut",
@@ -279,30 +294,7 @@
                 }
             ]
         },
-        {
-            "type": "group",
-            "startTime": "+=1.5",
-            "tweens": [
-                {
-                    "id": "img-intro-record-bg",
-                    "type": "from",
-                    "duration": 1.5,
-                    "props": {
-                        "autoAlpha": 0,
-                        "top": "100%"
-                    }
-                },
-                {
-                    "id": "img-intro-record-arm",
-                    "type": "from",
-                    "duration": 1.5,
-                    "props": {
-                        "autoAlpha": 0,
-                        "top": "100%"
-                    }
-                }
-            ]
-        },
+
 
         {
             "id": "img-intro-record",

@@ -31,6 +31,7 @@
 
   & .intro-rolechooser-title {
     text-align: center;
+    color: white;
   }
 
   & .intro-rolechooser-input {
@@ -42,6 +43,7 @@
       height: 28px;
       width: 300px;
       padding-left: 10px;
+
     }
     & .input-item {
       position: relative;
@@ -50,6 +52,7 @@
       margin: 20px 0px;
       & .input-label {
         font-family: $font-body;
+        color: white;
         text-align: right;
         width: 85px;
         float: left;
@@ -73,15 +76,16 @@
 }
 
 .intro-text {
-  font-family: $font-body;
+  font-family: $font-h1;
   text-transform: uppercase;
   font-size: 3em;
-  color: white;
+  color: #444;
+  opacity: 0.85;
   position: relative;
   margin: 0px auto;
   text-align: center;
   font-weight: 900;
-  text-shadow: 0px 0px 6px rgba(0,0,0,.8);
+  mix-blend-mode: color-burn;
 }
 
 #img-intro-record img{

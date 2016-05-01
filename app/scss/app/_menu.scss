@@ -35,76 +35,71 @@
 }
 
 .menu-module {
+  width: 700px;
+  min-height: 160px;
+  position: absolute;
+  box-sizing: border-box;
+  opacity: 0.8;
+
   & .content {
-    position: absolute;
-    left: 50px;
-    top: 85px;
+    box-sizing: border-box;
+    & h1 {
+      margin-top: 50px;
+      font-size: 4.0em;
+      text-transform: uppercase;
+    }
+    & .menu-button-label {
+      font-family: $font-h1;
+      font-size: 3.5em;
+    }
   }
+
 }
 
 #mod-1 {
-  background: url(../assets/images/menu/mod-bg-1.png);
-  width: 478px;
-  height: 174px;
-  & .content {
-    left: 50px;
-    top: 50px;
-  }
+  top: 1440px;
+  left: 50%;
+  margin-left: -430px;
+  @include rotate(-5deg);
 }
 #mod-2 {
-  background: url(../assets/images/menu/mod-bg-2.png);
-  width: 469px;
-  height: 497px;
-  & .content {
-    left: 30px;
-    top: 85px;
-  }
-  &.performance {
-    background: url(../assets/images/menu/mod-bg-2-performance.png);
-    width: 474px;
-    height: 170px;
-    & .content {
-      left: 30px;
-      top: 70px;
-    }
-  }
+  top: 2230px;
+  left: 50%;
+  margin-left: -50px;
+  @include rotate(5deg);
 }
 #mod-3 {
-  background: url(../assets/images/menu/mod-bg-3.png);
-  width: 555px;
-  height: 195px;
+  top: 3010px;
+  left: 50%;
+  margin-left: -490px;
+  @include rotate(-3deg);
 }
 #mod-4 {
-  background: url(../assets/images/menu/mod-bg-4.png);
-  width: 603px;
-  height: 257px;
-  & .content {
-    left: 100px;
-    top: 50px;
-  }
+  top: 3800px;
+  left: 50%;
+  margin-left: -150px;
+  @include rotate(6deg);
 }
 #mod-5 {
-  background: url(../assets/images/menu/mod-bg-5.png);
-  width: 589px;
-  height: 263px;
-  & .content {
-    top: 100px;
-    left: 40px;
-  }
+  top: 4620px;
+  left: 50%;
+  margin-left: -440px;
+  @include rotate(-17deg);
 }
 #mod-6 {
-  background: url(../assets/images/menu/mod-bg-6.png);
-  width: 475px;
-  height: 425px;
-
+  top: 5730px;
+  left: 50%;
+  margin-left: 0px;
+  @include rotate(7deg);
 }
-#mod-7 {
-  background: url(../assets/images/menu/mod-bg-7.png);
-  width: 474px;
-  height: 170px;
-  & .content {
-    top: 70px;
-  }
+
+
+.menu-mod-header {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  position: relative;
+
 }
 
 #menu-dev-container0 {
@@ -162,17 +157,13 @@
   cursor: pointer;
   margin-bottom: 12px;
 
-  & p:hover {
+  & .menu-button-label:hover {
     margin-left: 5px;
     text-decoration: underline;
   }
-  & p {
+  & .menu-button-label {
     transition: margin .2s;
-    color: #333;
-    font-family: $font-body;
-    font-size: 20px;
-    font-weight: bold;
-    text-transform: uppercase;
+
 
   }
 
@@ -223,8 +214,10 @@
 .menu-path {
   fill:none;
   stroke-width:3;
-  stroke:#fff;
+  stroke: #201b18;
   stroke-miterlimit:10;
+  //opacity: 0.8;
+  mix-blend-mode: color-burn;
 }
 
 .menu-banner {

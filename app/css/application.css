@@ -95,8 +95,8 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   font-weight: normal;
   font-style: normal; }
 .overlay-title, .progress-text, .progress-text-completed, .sound-text {
-  color: rgba(22, 13, 5, 0.8);
-  font-family: "shin_akiba_punxregular", sans-serif;
+  color: rgba(0, 0, 0, 0.8);
+  font-family: "belligerent_madnessregular", sans-serif;
   text-transform: uppercase; }
 
 html {
@@ -110,13 +110,14 @@ body {
   color: black; }
 
 h1 {
-  font-family: "shin_akiba_punxregular", sans-serif;
+  font-family: "belligerent_madnessregular", sans-serif;
   font-size: 30px;
   font-weight: 700;
   margin: 10px 0px;
   color: black; }
 
 .module-title {
+  text-transform: uppercase;
   max-width: 1500px;
   width: 100vw;
   margin: 10px;
@@ -180,7 +181,7 @@ html {
 body {
   height: 100vh;
   margin: 0;
-  background-color: #dcd2a4;
+  background-color: #e1e0e0;
   max-width: 1500px;
   background: #fff; }
 
@@ -567,7 +568,7 @@ body {
   max-height: 900px;
   overflow: hidden;
   position: relative;
-  background-color: #dcd2a4;
+  background-color: #e1e0e0;
   text-align: center; }
 
 #load-holder {
@@ -717,7 +718,7 @@ body {
     height: 100vh;
     width: 100vw;
     overflow: hidden;
-    background: #dcd2a4; }
+    background: #e1e0e0; }
 
 #menu-view {
   position: absolute;
@@ -756,66 +757,87 @@ body {
   transform: translateX(-50%);
   top: 0px; }
 
-.menu-module .content {
+.menu-module {
+  width: 700px;
+  min-height: 160px;
   position: absolute;
-  left: 50px;
-  top: 85px; }
+  box-sizing: border-box;
+  opacity: 0.8; }
+  .menu-module .content {
+    box-sizing: border-box; }
+    .menu-module .content h1 {
+      margin-top: 50px;
+      font-size: 4.0em;
+      text-transform: uppercase; }
+    .menu-module .content .menu-button-label {
+      font-family: "belligerent_madnessregular", sans-serif;
+      font-size: 3.5em; }
 
 #mod-1 {
-  background: url(../assets/images/menu/mod-bg-1.png);
-  width: 478px;
-  height: 174px; }
-  #mod-1 .content {
-    left: 50px;
-    top: 50px; }
+  top: 1440px;
+  left: 50%;
+  margin-left: -430px;
+  -webkit-transform: rotate(-5deg);
+  -moz-transform: rotate(-5deg);
+  -ms-transform: rotate(-5deg);
+  -o-transform: rotate(-5deg);
+  transform: rotate(-5deg); }
 
 #mod-2 {
-  background: url(../assets/images/menu/mod-bg-2.png);
-  width: 469px;
-  height: 497px; }
-  #mod-2 .content {
-    left: 30px;
-    top: 85px; }
-  #mod-2.performance {
-    background: url(../assets/images/menu/mod-bg-2-performance.png);
-    width: 474px;
-    height: 170px; }
-    #mod-2.performance .content {
-      left: 30px;
-      top: 70px; }
+  top: 2230px;
+  left: 50%;
+  margin-left: -50px;
+  -webkit-transform: rotate(5deg);
+  -moz-transform: rotate(5deg);
+  -ms-transform: rotate(5deg);
+  -o-transform: rotate(5deg);
+  transform: rotate(5deg); }
 
 #mod-3 {
-  background: url(../assets/images/menu/mod-bg-3.png);
-  width: 555px;
-  height: 195px; }
+  top: 3010px;
+  left: 50%;
+  margin-left: -490px;
+  -webkit-transform: rotate(-3deg);
+  -moz-transform: rotate(-3deg);
+  -ms-transform: rotate(-3deg);
+  -o-transform: rotate(-3deg);
+  transform: rotate(-3deg); }
 
 #mod-4 {
-  background: url(../assets/images/menu/mod-bg-4.png);
-  width: 603px;
-  height: 257px; }
-  #mod-4 .content {
-    left: 100px;
-    top: 50px; }
+  top: 3800px;
+  left: 50%;
+  margin-left: -150px;
+  -webkit-transform: rotate(6deg);
+  -moz-transform: rotate(6deg);
+  -ms-transform: rotate(6deg);
+  -o-transform: rotate(6deg);
+  transform: rotate(6deg); }
 
 #mod-5 {
-  background: url(../assets/images/menu/mod-bg-5.png);
-  width: 589px;
-  height: 263px; }
-  #mod-5 .content {
-    top: 100px;
-    left: 40px; }
+  top: 4620px;
+  left: 50%;
+  margin-left: -440px;
+  -webkit-transform: rotate(-17deg);
+  -moz-transform: rotate(-17deg);
+  -ms-transform: rotate(-17deg);
+  -o-transform: rotate(-17deg);
+  transform: rotate(-17deg); }
 
 #mod-6 {
-  background: url(../assets/images/menu/mod-bg-6.png);
-  width: 475px;
-  height: 425px; }
+  top: 5730px;
+  left: 50%;
+  margin-left: 0px;
+  -webkit-transform: rotate(7deg);
+  -moz-transform: rotate(7deg);
+  -ms-transform: rotate(7deg);
+  -o-transform: rotate(7deg);
+  transform: rotate(7deg); }
 
-#mod-7 {
-  background: url(../assets/images/menu/mod-bg-7.png);
-  width: 474px;
-  height: 170px; }
-  #mod-7 .content {
-    top: 70px; }
+.menu-mod-header {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  position: relative; }
 
 #menu-dev-container0 {
   position: absolute;
@@ -864,16 +886,11 @@ body {
   position: relative;
   cursor: pointer;
   margin-bottom: 12px; }
-  .menu-button p:hover {
+  .menu-button .menu-button-label:hover {
     margin-left: 5px;
     text-decoration: underline; }
-  .menu-button p {
-    transition: margin .2s;
-    color: #333;
-    font-family: "Avenir", sans-serif;
-    font-size: 20px;
-    font-weight: bold;
-    text-transform: uppercase; }
+  .menu-button .menu-button-label {
+    transition: margin .2s; }
   .menu-button .status-icon {
     position: absolute;
     left: 8px;
@@ -904,8 +921,9 @@ body {
 .menu-path {
   fill: none;
   stroke-width: 3;
-  stroke: #fff;
-  stroke-miterlimit: 10; }
+  stroke: #201b18;
+  stroke-miterlimit: 10;
+  mix-blend-mode: color-burn; }
 
 .menu-banner {
   background: url(../assets/images/menu/banner-bg-blue.png);
@@ -1015,7 +1033,8 @@ body {
   top: 50%;
   margin-top: -50px; }
   #intro-rolechooser-container .intro-rolechooser-title {
-    text-align: center; }
+    text-align: center;
+    color: white; }
   #intro-rolechooser-container .intro-rolechooser-input {
     text-align: left; }
     #intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
@@ -1031,6 +1050,7 @@ body {
       margin: 20px 0px; }
       #intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
         font-family: "Avenir", sans-serif;
+        color: white;
         text-align: right;
         width: 85px;
         float: left;
@@ -1047,15 +1067,16 @@ body {
         border: 1px solid #ccc; }
 
 .intro-text {
-  font-family: "Avenir", sans-serif;
+  font-family: "belligerent_madnessregular", sans-serif;
   text-transform: uppercase;
   font-size: 3em;
-  color: white;
+  color: #444;
+  opacity: 0.85;
   position: relative;
   margin: 0px auto;
   text-align: center;
   font-weight: 900;
-  text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8); }
+  mix-blend-mode: color-burn; }
 
 #img-intro-record img {
   position: absolute;
@@ -1155,7 +1176,7 @@ body {
     width: 275px;
     height: 45px; }
     #badge-view .badge-holder .badge-banner h1 {
-      font-family: "shin_akiba_punxregular", sans-serif;
+      font-family: "belligerent_madnessregular", sans-serif;
       padding-top: 2px;
       font-size: 2.0em;
       text-transform: uppercase;
@@ -1208,62 +1229,61 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%); }
 
+.resource-bullet {
+  font-family: "cf_punkrockshowregular", sans-serif; }
+
 .resource-container {
-  width: 70vw;
+  width: 80vw;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  top: 150px;
-  padding: 25px;
-  background: rgba(0, 0, 0, 0.05);
-  -moz-border-radius: 16px;
-  -webkit-border-radius: 16px;
-  border-radius: 16px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  top: 200px;
   text-align: center; }
   .resource-container h2 {
     font-weight: 800;
-    font-size: 4em; }
+    font-size: 4em;
+    text-align: left; }
   .resource-container li {
     list-style: none;
-    line-height: 120%; }
+    line-height: 130%; }
   .resource-container a {
     color: black;
     font-size: 20px;
     font-family: "Avenir", sans-serif;
     list-style: none;
-    line-height: 120%;
-    text-decoration: none; }
+    line-height: 130%;
+    text-decoration: none;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    border-radius: 4px;
+    padding: 0 10px; }
     .resource-container a:hover {
-      text-decoration: underline; }
+      background: rgba(0, 0, 0, 0.2); }
 
 .resource-list {
   -webkit-column-width: 20em;
   -webkit-column-gap: 2em;
-  -webkit-column-rule: 1px solid #eee;
   -webkit-column-count: 2;
   -moz-column-width: 20em;
   -moz-column-gap: 2em;
-  -moz-column-rule: 1px solid #eee;
   -moz-column-count: 2;
   -ms-column-width: 20em;
   -ms-column-gap: 2em;
-  -ms-column-rule: 1px solid #eee;
   -ms-column-count: 2;
   column-width: 20em;
   column-gap: 2em;
-  column-rule: 1px solid #eee;
   column-count: 2; }
 
 .resource-group {
-  /*break-inside: avoid-column;
+  break-inside: avoid-column;
   -webkit-column-break-inside: avoid;
   page-break-inside: avoid;
   overflow: hidden;
-  display:inline-block;*/
-  margin-bottom: 20px; }
+  display: inline-block;
+  margin-bottom: 20px;
+  text-align: left; }
 
 #customJiraTrigger {
   position: fixed;
@@ -1709,7 +1729,7 @@ body {
 .pt-txt-header {
   position: relative;
   color: white;
-  font-family: "shin_akiba_punxregular", sans-serif;
+  font-family: "belligerent_madnessregular", sans-serif;
   font-weight: 400;
   font-size: 2.4em; }
 

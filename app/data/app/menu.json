@@ -3,51 +3,130 @@
         {"id": "menu-bg", "src": "assets/images/menu/menu-mock.jpg"}
 
     ],
-    "colors": {"backgroundColor": "#854c9e"},
+    "colors": {"backgroundColor": "#e1e0e0"},
 
     "elements": [
         {
+            "id": "menu-dev-bg",
+            "el": "<img src='assets/images/menu/menu-mock.jpg'/>",
+            "props": {
+            }
+        },
+        {
             "id": "line-101",
             "class": "menu-line",
-            "el": "<div><svg viewBox='0 0 148 413.5'><polyline class='menu-path' points='0.5 0 0.5 131 145.2 131 145.2 413 127.1 413 '/></svg></div>",
+            "el": "<div><svg viewBox='0 0 306 837'><path class='menu-path' d='M164.3 33.4c13.5-17.9 37.2-24 59.2-28.6 14.4-3 29.4-5.8 43.6-1.9 17.6 4.8 32.8 20.2 35 38.3 3.5 29.3-19.5 36.6-19.9 47.9 2.4 8 19.9-5.3 22.9 0.1 3 30.1-21.8 62.5-48.3 77 -26.6 14.5-57.6 18.1-87.7 21.3 -5.5 0.6-11.2 1.1-16.3-1 -13.6-5.6-12.1-28.7 1.2-35 13.3-6.3 30.4 3 35.6 16.8 5.2 13.8 0.7 29.8-7.9 41.7 -8.7 11.9-21 20.7-33 29.1 -31 21.8-62 43.6-92.9 65.4 -16.4 11.6-33.3 23.5-44.2 40.4s-14.8 39.9-4.1 56.9c4.2 6.7 10.5 12.3 13 19.8 6.7 19.9-15.8 43.1-5 61.2 7 11.8 23.3 12.8 37 14.2 13.7 1.4 30.3 8.3 30.3 22 0 16-21.7 21.8-30.1 35.4 -8.2 13.2-2.2 30 1.6 45 6.9 27.3 5.5 56.6-4 83.1 -1.8 5-3.9 10.2-2.8 15.4 1 4.9 4.6 8.7 8.2 12.2 17.9 17.5 39.8 34.8 43.2 59.6 0.6 4.4 0.5 9.2-1.7 13 -6 10.4-21.3 7.8-33.3 8.3 -23.4 1.1-44.1 22.4-44.4 45.9'/></svg></div>",
             "props": {
                 "left": "50%",
-                "marginLeft": "20px",
-                "top": "735",
-                "width": "148",
-                "height": "413"
+                "marginLeft": "-155px",
+                "top": "585",
+                "width": "306",
+                "height": "837"
             }
         },
         {
-            "id": "wall",
-            "el": "<img src='assets/images/menu/wall.png' />",
+            "id": "line-102",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 652.5 562.7'><path class='menu-path' d='M252.2 0.1c-1.6 15.1-14.9 26.7-29.3 31.5s-29.9 4.4-45 5.1c-3.9 0.2-8 0.5-11.2 2.6 -8.4 5.3-6.6 18.7 0 26.1 6.5 7.4 16.1 11.5 23.4 18.1 7.3 6.6 12.1 18.5 6 26.3 -7.2 9.2-26.7 9.7-25.4 21.4 0.3 2.9 2.2 5.4 3.4 8.1 4.9 10.8-0.4 23.3-6.3 33.5 -9 15.7-19.8 30.7-34.5 41.1 -14.7 10.3-32.3 15.3-49.5 20.2 -17.4 4.9-35.9 9.9-53.4 5.3s-33.1-22.3-28.4-39.8c4.6-17.1 26-24.8 43.2-20.7s30.9 16.6 43.9 28.6c12.8 11.9 25.6 23.8 38.4 35.7 3.2 3 6.6 6.1 10.8 7.6 5.4 2 11.4 1.1 17 0.2 16.5-2.6 33.9-5.5 47.1-15.8 8.1-6.3 14.1-14.9 19.8-23.4 28-41.1 58-84.9 104.1-103.6 46.1-18.7 98.7-7.9 145.8 8.4 27.7 9.6 55.9 21.8 74.7 44.4 30.4 36.4 25.8 96.8-9.7 128.2 -5.1 4.5-11.2 9.6-10.9 16.4 0.1 3.2 1.7 6.1 3.3 8.9 5.9 10.6 12 21.3 20.4 30 23.2 23.8 61.5 29.2 82.5 55.1 17 20.9 18.4 50 19.1 76.9 0.5 19.1-0.2 41.2-15.1 53.2 -11.9 9.6-28.8 9.2-44.1 8.4 -19.3-1.1-38.7-2.2-58-3.3 -9.9-0.6-20.2-1-29.2 3.3s-15.5 15.1-11.7 24.2'/></svg></div>",
             "props": {
-                "top": "3635",
-                "left": "55%",
-                "marginLeft": "-275px"
+                "left": "50%",
+                "marginLeft": "-242px",
+                "top": "1635",
+                "width": "653",
+                "height": "563"
             }
         },
         {
-            "id": "banner-1",
-            "class": "menu-banner",
-            "el": "<div><div class='content'></div></div>",
+            "id": "line-103",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 612 550.4'><path class='menu-path' d='M360.7 0.1c3.9 30.3 7.3 48.2 32.8 64.3 6.9 3.9 65.8 15.4 104-12 8.1-5.8 31.5-23.5 44.5-14.9 10.2 10.9 13.5 26.5 19.4 40.2 7.1 16.7 51.2 6.9 33.9 27.2 -5.2 20.7 12.9 20.2 15.3 34.7 1.4 8.9-2.8 17.7-6.4 25.9 -13.9 31.5-39.2 33-21.1 62.3 14.5 23.5 19.8 26.3 5.5 52 -1.8 3.1-14.5 10.7-18 11.5 -35.2 7.6-74-33.5-104-30 -19 5.5-23.6 41.8-39.4 52.5 -10 6.8-22.7 12.5-33.9 7.8 -9.2-3.9-14.4-14.1-15.1-24 -0.8-9.9 2.1-19.7 5.1-29.2 1-3.3 2.1-6.8 1.7-10.2 -1.4-12-33.3-14.1-45.3-14 -23.5 11.5 14.4 49.1 13.5 74.1 -0.3 9.8-0.9 20.5-7.2 28.1 -4.4 5.3-11 8.3-17.5 10.9 -23.9 9.5-50.1 15.6-75.4 10.6 -14.7-2.9-28.4-9.4-42.9-13 -14.5-3.6-31-3.9-43.3 4.7s-17 28.4-6.2 38.8c3.5 3.4 8.9 7 7.5 11.8 -0.5 1.7-1.8 3-3 4.1 -22.7 21.1-57.5 28.1-86.6 17.4 -9.9-3.7-20.8-9.3-30.5-4.9 -3.9 1.7-7 4.9-9.9 8.2 -17.8 20.2-30.7 44.9-37 71.1 10.4 6.5 23.6 6.4 35.9 6 12.3-0.4 25.5-0.5 35.9 6.1 10.4 6.6 15.5 22.8 6.8 31.5'/></svg></div>",
             "props": {
                 "left": "50%",
-                "marginLeft": "-441px",
-                "top": "866px"
+                "marginLeft": "-263px",
+                "top": "2430",
+                "width": "612",
+                "height": "550"
+            }
+        },
+        {
+            "id": "line-104",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 306 837'><path class='menu-path' d=''/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-155px",
+                "top": "580",
+                "width": "306",
+                "height": "837"
+            }
+        },
+        {
+            "id": "line-105",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 306 837'><path class='menu-path' d=''/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-155px",
+                "top": "580",
+                "width": "306",
+                "height": "837"
+            }
+        },
+        {
+            "id": "line-106",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 306 837'><path class='menu-path' d=''/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-155px",
+                "top": "580",
+                "width": "306",
+                "height": "837"
             }
         },
         {
             "id": "mod-1",
             "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
+            "el": "<div><div class='content'><h1 id='banner-1' class='menu-mod-header'></h1></div></div>",
             "props": {
-                "left": "50%",
-                "marginLeft": "-315px",
-                "top": "1061px",
-                "rotation": "-2deg"
+            }
+        },
+        {
+            "id": "mod-2",
+            "class": "menu-module",
+            "el": "<div><div class='content'><h1 id='banner-2' class='menu-mod-header'></h1></div></div>",
+            "props": {
+            }
+        },
+        {
+            "id": "mod-3",
+            "class": "menu-module",
+            "el": "<div><div class='content'><h1 id='banner-3' class='menu-mod-header'></h1></div></div>",
+            "props": {
+            }
+        },
+        {
+            "id": "mod-4",
+            "class": "menu-module",
+            "el": "<div><div class='content'><h1 id='banner-4' class='menu-mod-header'></h1></div></div>",
+            "props": {
+            }
+        },
+        {
+            "id": "mod-5",
+            "class": "menu-module",
+            "el": "<div><div class='content'><h1 id='banner-5' class='menu-mod-header'></h1></div></div>",
+            "props": {
+            }
+        },
+        {
+            "id": "mod-6",
+            "class": "menu-module",
+            "el": "<div><div class='content'><h1 id='banner-6' class='menu-mod-header'></h1></div></div>",
+            "props": {
             }
         }
+
 
 
     ],
@@ -60,28 +139,11 @@
             "animations": [
 
                 {
-                    "el": "mod-1",
-                    "scene": {
-                        "offset": 175,
-                        "triggerElement": "#banner-1"
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 0.5,
-
-                        "props": {
-                            "scale": 0.7,
-                            "rotation": "-=10deg",
-                            "ease": "Back.easeOut"
-                        }
-                    }
-                },
-                {
                     "el": "line-101 .menu-path",
                     "scene": {
-                        "duration": 450,
+                        "duration": 600,
                         "triggerElement": "#line-101",
-                        "offset": -150
+                        "offset": 100
                     },
                     "tween": {
                         "type": "to",
@@ -91,24 +153,51 @@
                             "ease": "Linear.easeNone"
                         }
                     }
-                },
+                }
+            ]
+        },
+        {
+            "id": "102",
+            "animations": [
+
                 {
-                    "el": "start",
+                    "el": "line-102 .menu-path",
                     "scene": {
-                        "triggerElement": "#line-101",
-                        "offset": 100
+                        "duration": 600,
+                        "triggerElement": "#line-102",
+                        "offset": 20
                     },
                     "tween": {
-                        "type": "from",
-                        "duration": 1.0,
+                        "type": "to",
+
                         "props": {
-                            "rotation": "-5deg",
-                            "scale": 0.5,
-                            "ease": "Bounce.easeOut"
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
                         }
                     }
                 }
+            ]
+        },
+        {
+            "id": "103",
+            "animations": [
 
+                {
+                    "el": "line-103 .menu-path",
+                    "scene": {
+                        "duration": 600,
+                        "triggerElement": "#line-103",
+                        "offset": 20
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                }
             ]
         }
     ]
