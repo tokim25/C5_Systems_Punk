@@ -41,6 +41,8 @@
   box-sizing: border-box;
   opacity: 0.8;
 
+  mix-blend-mode: multiply;
+
   & .content {
     box-sizing: border-box;
     & h1 {
@@ -156,29 +158,43 @@
   position: relative;
   cursor: pointer;
   margin-bottom: 12px;
+  //color: #222;
+  transition: margin .2s;
 
-  & .menu-button-label:hover {
-    margin-left: 5px;
+  &:hover .menu-button-label{
     text-decoration: underline;
   }
+  &:hover {
+    margin-left: 5px;
+  }
   & .menu-button-label {
-    transition: margin .2s;
-
-
+    /*font-family: $font-h4;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: $main-brown;*/
+    pointer-events: none;
   }
 
   & .status-icon {
-    position: absolute;
+    /*position: absolute;
     left: 8px;
     top: -2px;
     width: 16px;
     height: 20px;
-    background: url('../assets/images/menu/menu-status-icons.png') no-repeat;
+    background: url('../assets/images/menu/menu-status-icons.png') no-repeat;*/
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    width: 20px;
+    height: 20px;
+    background: url(../assets/images/ui/menu-status-icons.png) no-repeat;
+    pointer-events: none;
   }
 
   &.locked {
-    & p {
-      opacity: 0.6;
+    & .menu-button-label {
+      opacity: 0.8;
     }
     cursor: default;
     pointer-events: none;
@@ -187,7 +203,7 @@
     }
   }
   &.not-started.locked {
-    opacity: 0.6;
+    opacity: 0.8;
     cursor: default;
     pointer-events: none;
     & .status-icon {

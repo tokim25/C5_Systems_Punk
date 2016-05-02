@@ -745,7 +745,8 @@ body {
   min-height: 160px;
   position: absolute;
   box-sizing: border-box;
-  opacity: 0.8; }
+  opacity: 0.8;
+  mix-blend-mode: multiply; }
   .menu-module .content {
     box-sizing: border-box; }
     .menu-module .content h1 {
@@ -868,28 +869,42 @@ body {
   padding-left: 30px;
   position: relative;
   cursor: pointer;
-  margin-bottom: 12px; }
-  .menu-button .menu-button-label:hover {
-    margin-left: 5px;
+  margin-bottom: 12px;
+  transition: margin .2s; }
+  .menu-button:hover .menu-button-label {
     text-decoration: underline; }
+  .menu-button:hover {
+    margin-left: 5px; }
   .menu-button .menu-button-label {
-    transition: margin .2s; }
+    /*font-family: $font-h4;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: $main-brown;*/
+    pointer-events: none; }
   .menu-button .status-icon {
-    position: absolute;
+    /*position: absolute;
     left: 8px;
     top: -2px;
     width: 16px;
     height: 20px;
-    background: url("../assets/images/menu/menu-status-icons.png") no-repeat; }
+    background: url('../assets/images/menu/menu-status-icons.png') no-repeat;*/
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    width: 20px;
+    height: 20px;
+    background: url(../assets/images/ui/menu-status-icons.png) no-repeat;
+    pointer-events: none; }
   .menu-button.locked {
     cursor: default;
     pointer-events: none; }
-    .menu-button.locked p {
-      opacity: 0.6; }
+    .menu-button.locked .menu-button-label {
+      opacity: 0.8; }
     .menu-button.locked .status-icon {
       background-position: 0px -48px; }
   .menu-button.not-started.locked {
-    opacity: 0.6;
+    opacity: 0.8;
     cursor: default;
     pointer-events: none; }
     .menu-button.not-started.locked .status-icon {
@@ -2325,7 +2340,7 @@ body {
     background: url(../assets/images/video/video-bg.png) no-repeat; }
 
 #quiz-view .sign-popup {
-  left: 100px; }
+  right: 100px; }
 
 .quiz-game-container {
   width: 550px;
