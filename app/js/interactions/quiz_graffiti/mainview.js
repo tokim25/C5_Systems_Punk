@@ -333,7 +333,7 @@ define([
         },
 
         onDestroy: function () {
-            this.stopAnimation();
+            //this.stopAnimation();
         }
 
 
