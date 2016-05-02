@@ -44,7 +44,7 @@
                     "points": 10
                 },
                 {
-                    "title": "Lab: ",
+                    "title": "Lab: Systems",
                     "moduleName": "Lab",
                     "path": "interactions/lab/module",
                     "url": "data/interactions/103/lab_A.json",
@@ -103,7 +103,7 @@
                     "title": "Video: DFP",
                     "moduleName": "VideoDFP",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/105/video_dfp.json",
+                    "url": "data/interactions/105/video_dfp_ABC.json",
                     "status": 0,
                     "points": 10
                 },

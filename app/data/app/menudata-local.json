@@ -1,14 +1,14 @@
 {
     "menu": [
         {
-            "name": "Intro to Products",
+            "name": "Intro to Systems",
             "id": "101",
             "modules": [
                 {
-                    "title": "Intro to Products",
+                    "title": "Introduction to Systems",
                     "moduleName": "IntroPodcast",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/intro_podcast.json",
+                    "url": "data/interactions/101/intro_podcast_C.json",
                     "status": 0,
                     "points": 10
                 }
@@ -16,14 +16,103 @@
 
         },
         {
-            "name": "Module2",
+            "name": "Salesforce",
             "id": "102",
             "modules": [
                 {
-                    "title": "Module2 Title",
-                    "moduleName": "Mod2Name",
-                    "path": "interactions/pageturner/module",
-                    "url": "data/interactions/pageturner_overview102.json",
+                    "title": "Video: Salesforce",
+                    "moduleName": "VideoSalesforce",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/102/video_salesforce.json",
+                    "badge": {"id":"badge1", "name": "The Skulliwag"},
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "The Avails Tool",
+            "id": "103",
+            "modules": [
+                {
+                    "title": "Video: The Avails Tool",
+                    "moduleName": "VideoAvailsTool",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/103/video_availstool.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Lab: Systems",
+                    "moduleName": "Lab",
+                    "path": "interactions/lab/module",
+                    "url": "data/interactions/103/lab_BC.json",
+                    "badge": {"id":"badge2", "name": "The Scowl & Slouch"},
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Campaign Insights",
+            "id": "104",
+            "modules": [
+                {
+                    "title": "Video 1: The Dashboard View",
+                    "moduleName": "VideoDashboard",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/104/campaigninsights1.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Video 2: The Products Table",
+                    "moduleName": "VideoProdTable",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/104/campaigninsights2.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Video 3: Geographies and Demographics",
+                    "moduleName": "VideoGeoDem",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/104/campaigninsights3.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Video 4: Exporting",
+                    "moduleName": "VideoExporting",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/104/campaigninsights4.json",
+                    "badge": {"id":"badge3", "name": "The Stick & Poke"},
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "DFP",
+            "id": "105",
+            "modules": [
+                {
+                    "title": "Video: DFP",
+                    "moduleName": "VideoDFP",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/105/video_dfp_ABC.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz",
+                    "moduleName": "Quiz",
+                    "path": "interactions/quiz_graffiti/module",
+                    "url": "data/interactions/105/quiz.json",
+                    "badge": {"id":"badge4", "name": "The Kaleidoscope"},
                     "status": 0,
                     "points": 10
                 }
@@ -32,7 +121,7 @@
         },
         {
             "name": "Graduation",
-            "id": "107",
+            "id": "106",
             "modules": [
                 {
                     "title": "Conclusion",

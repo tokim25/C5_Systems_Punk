@@ -1,5 +1,5 @@
 {
-    "name": "School of Hip Hop",
+    "name": "School of Punk",
 
     "assetManifest": [
         {"id": "intro-pandora-logo", "src": "assets/images/intro/intro-pandora-logo.png"},
@@ -7,7 +7,6 @@
         {"id": "intro-banner", "src": "assets/images/intro/intro-banner.png"},
         {"id": "intro-record-light", "src": "assets/images/intro/intro-record-light.png"},
         {"id": "intro-record", "src": "assets/images/intro/intro-record.png"},
-        {"id": "intro-record-bg", "src": "assets/images/intro/intro-record-bg.png"},
         {"id": "intro-record-arm", "src": "assets/images/intro/intro-record-arm.png"},
         {"id": "intro-record-knob", "src": "assets/images/intro/intro-record-knob.png"}
     ],
@@ -18,7 +17,7 @@
         "backgroundColor": "#683c7c"
     },
 
-    "roleChooserLabel": "Enter your name\nand select your role.",
+    "roleChooserLabel": "Enter your name<br>and select your role.",
 
     "elements": [
 
@@ -50,21 +49,9 @@
         {
             "id": "txt-intro-subhead",
             "class": "intro-text",
-            "el": "<h2>introduction to products</h2>",
+            "el": "<h2>introduction to systems</h2>",
             "props": {
                 "top": "150px"
-            }
-        },
-        {
-            "id": "img-intro-record-bg",
-            "el": "<img src='assets/images/intro/intro-record-bg.png'/>",
-            "props": {
-                "top": "50%",
-                "marginTop": "-150px",
-                "width": "968px",
-                "marginLeft": "-325px",
-                "left": "50%",
-                "mixBlendMode": "overlay"
             }
         },
         {
@@ -72,9 +59,9 @@
             "el": "<div><img id='img-intro-record-disc' src='assets/images/intro/intro-record.png'/><img src='assets/images/intro/intro-record-light.png'/></div>",
             "props": {
                 "top": "50%",
-                "marginTop": "-150px",
-                "width": "515",
-                "marginLeft": "-270px",
+                "marginTop": "-180px",
+                "width": "600",
+                "marginLeft": "-355px",
                 "left": "50%"
             }
         },
@@ -93,9 +80,9 @@
             "el": "<img src='assets/images/intro/intro-record-knob.png'/>",
             "props": {
                 "top": "50%",
-                "marginTop": "-130px",
-                "width": "968px",
-                "marginLeft": "-215px",
+                "marginTop": "320px",
+                "width": "141px",
+                "marginLeft": "-400px",
                 "left": "50%"
             }
         },
@@ -106,7 +93,7 @@
                 "right": "25px",
                 "marginRight": "0px",
                 "top": "25px",
-                "mixBlendMode": "colorBurn",
+                "mixBlendMode": "color-burn",
                 "opacity": "0.85"
             }
         },
@@ -119,7 +106,7 @@
                 "left": "50%",
                 "marginLeft": "-112px",
                 "scale": 1.4,
-                "mixBlendMode": "colorBurn",
+                "mixBlendMode": "color-burn",
                 "opacity": "0.85"
             }
         },
@@ -313,7 +300,7 @@
             "duration": 1.5,
             "props": {
                 "rotation": "-20deg",
-                "transformOrigin": "103px 91px"
+                "transformOrigin": "175px 55px"
             }
         },
         {
@@ -368,14 +355,6 @@
                 },
                 {
                     "id": "txt-intro-subhead",
-                    "type": "to",
-                    "duration": 1.5,
-                    "props": {
-                        "autoAlpha": 0
-                    }
-                },
-                {
-                    "id": "img-intro-record-bg",
                     "type": "to",
                     "duration": 1.5,
                     "props": {

@@ -20,22 +20,24 @@
 }
 
 #intro-continue-button {
-  @include standard-button(white, 2.0em, #1fb7e7);
+  @include standard-button();
 }
 
 #intro-rolechooser-container {
   @include horizontal-align;
   width: 500px;
   top: 50%;
-  margin-top: -50px;
+  margin-top: -130px;
 
   & .intro-rolechooser-title {
     text-align: center;
     color: white;
+    line-height: 130%;
   }
 
   & .intro-rolechooser-input {
     text-align: left;
+    margin-top: 25px;
 
     input[type="text"] {
       font-family: $font-body;
@@ -49,7 +51,7 @@
       position: relative;
       width: 500px;
       height: 40px;
-      margin: 20px 0px;
+      margin: 15px 0px;
       & .input-label {
         font-family: $font-body;
         color: white;
@@ -79,8 +81,8 @@
   font-family: $font-h1;
   text-transform: uppercase;
   font-size: 3em;
-  color: #444;
-  opacity: 0.85;
+  color: #333;
+  //opacity: 0.85;
   position: relative;
   margin: 0px auto;
   text-align: center;

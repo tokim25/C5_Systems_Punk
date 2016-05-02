@@ -1,16 +1,18 @@
 .conclusion-record-container {
   @include horizontal-align;
   position: relative;
-  margin: 50px 0px;
+  margin: 20px 0px 70px;
   padding: 20px 0px 30px 30px;
   width: 400px;
   height: 300px;
-  border: 2px white solid;
+
+
 
 }
 
+
 .conclusion-record {
-  background: url(../assets/images/conclusion/conclusion-record.png) no-repeat;
+  background: url(../assets/images/intro/intro-record.png) no-repeat;
   background-size: cover;
   width: 330px;
   height: 330px;
@@ -21,7 +23,7 @@
 }
 
 .conclusion-record-light {
-  background: url(../assets/images/conclusion/conclusion-record-light.png) no-repeat;
+  background: url(../assets/images/intro/intro-record-light.png) no-repeat;
   background-size: cover;
   width: 330px;
   height: 330px;
@@ -32,10 +34,12 @@
 }
 
 .conclusion-record-arm {
-  background: url(../assets/images/conclusion/conclusion-record-arm.png) no-repeat;
-  width: 224px;
-  height: 300px;
-  right: 0px;
+  background: url(../assets/images/intro/intro-record-arm.png) no-repeat;
+  width: 202px;
+  height: 320px;
+  background-size: cover;
+  right: -40px;
+  top: -15px;
   position: absolute;
   display: block;
 }

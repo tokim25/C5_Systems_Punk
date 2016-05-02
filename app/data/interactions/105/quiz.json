@@ -12,7 +12,7 @@
     ],
 
     "colors": {
-        "backgroundImage": "bg-quiz"
+        "backgroundImage": "bg-quiz-splash"
     },
 
     "randomize": true,
@@ -92,7 +92,7 @@
                     "text": "Sales Research Tools",
                     "result": "correct",
                     "feedback": {
-                        "title": "By George, I think he’s got it!",
+                        "title": "By George,<br>I think he’s got it!",
                         "body": "The Sales Research Tools include some great insights and benchmarks, like video completion rates, audience insights and CTR benchmarks."
                     }
                 },
@@ -167,7 +167,7 @@
             "pattern": 0,
             "choices": [
                 {
-                    "text": "10%",
+                    "text": "10 <span class='special-class'>%</span>",
                     "result": "correct",
                     "feedback": {
                         "title": "You got it, mate!",
@@ -175,26 +175,26 @@
                     }
                 },
                 {
-                    "text": "90%",
+                    "text": "90 <span class='special-class'>%</span>",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Oy, I think you overshot it.",
+                        "title": "Oy, I think<br>you overshot it.",
                         "body": "At this stage, Slingshot should allow you to send an insertion order for approval. That’s a little ahead of where we want to be, innit?"
                     }
                 },
                 {
-                    "text": "100%",
+                    "text": "100 <span class='special-class'>%</span>",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Oy, I think you overshot it.",
+                        "title": "Oy, I think<br>you overshot it.",
                         "body": "At this stage, the opportunity is closed/won. That’s a little ahead of where we want to be, innit?"
                     }
                 },
                 {
-                    "text": "0%",
+                    "text": "0 <span class='special-class'>%</span>",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Mate, you know that’s wrong, right?",
+                        "title": "Mate, you know<br>that’s wrong, right?",
                         "body": "Slingshot can only generate an order shell once a Salesforce opportunity is created. "
                     }
                 }

@@ -20,7 +20,7 @@
                 "body": "<p>You have two goals in this lab:</p><ol><li>Pull avails using the Avails Tool</li><li>Manage and document a campaign in Salesforce</li></ol>"
             },
             {
-                "header": "Um... How?",
+                "header": "Um<span class='special-class'>...</span> How<span class='special-class'>?</span>",
                 "body": "<p>Great question. We've created some specific resources to help you with this lab. Let's organize these resources as systems and documents.</p>"
             },
             {
@@ -33,7 +33,7 @@
             },
             {
                 "header": "Resources",
-                "body": "<p>Click the link below to get your lab resources.</p><p><a target='_blank' href=''>Lab Assets</a></p><p>Once you've completed your lab assignment, click the Continue button.</p>"
+                "body": "<p>Click the link below to get your lab resources.</p><p><a class='lab-download' target='_blank' href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=06940000002WILv'>Lab Assets</a></p><p>Once you've completed your lab assignment, click the Continue button.</p>"
             }
         ],
         "conclusion": [

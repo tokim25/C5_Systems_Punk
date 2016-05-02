@@ -60,21 +60,6 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   user-select: none; }
 
 @font-face {
-  font-family: 'ostrich_sansheavy';
-  src: url("../assets/fonts/ostrichsans-heavy-webfont.woff2") format("woff2"), url("../assets/fonts/ostrichsans-heavy-webfont.woff") format("woff"), url("../assets/fonts/ostrichsans-heavy-webfont.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal; }
-@font-face {
-  font-family: 'shin_akiba_punxbold';
-  src: url("../assets/fonts/shinakibapunx_bold-webfont.woff2") format("woff2"), url("../assets/fonts/shinakibapunx_bold-webfont.woff") format("woff"), url("../assets/fonts/shinakibapunx_bold-webfont.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal; }
-@font-face {
-  font-family: 'shin_akiba_punxregular';
-  src: url("../assets/fonts/shinakibapunx-webfont.woff2") format("woff2"), url("../assets/fonts/shinakibapunx-webfont.woff") format("woff"), url("../assets/fonts/shinakibapunx-webfont.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal; }
-@font-face {
   font-family: 'belligerent_madnessregular';
   src: url("../assets/fonts/belligerent-webfont.woff") format("woff"), url("../assets/fonts/belligerent-webfont.ttf") format("truetype");
   font-weight: normal;
@@ -87,11 +72,6 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
 @font-face {
   font-family: 'cf_punkrockshowregular';
   src: url("../assets/fonts/cf_punkrockshow-webfont.woff2") format("woff2"), url("../assets/fonts/cf_punkrockshow-webfont.woff") format("woff"), url("../assets/fonts/cf_punkrockshow-webfont.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal; }
-@font-face {
-  font-family: 'avenir-black';
-  src: url("../assets/fonts/avenirltstd-black-webfont.woff") format("woff"), url("../assets/fonts/avenirltstd-black-webfont.ttf") format("truetype");
   font-weight: normal;
   font-style: normal; }
 .overlay-title, .progress-text, .progress-text-completed, .sound-text {
@@ -115,6 +95,9 @@ h1 {
   font-weight: 700;
   margin: 10px 0px;
   color: black; }
+
+.special-class {
+  font-family: "belligerent_madnessregular", sans-serif; }
 
 .module-title {
   text-transform: uppercase;
@@ -992,8 +975,8 @@ body {
   width: 200px;
   height: 73px;
   padding-top: 22px;
-  color: white;
-  font-size: 2em;
+  color: #000;
+  font-size: 3.6em;
   font-weight: 700;
   font-family: "vtks_rashregular", sans-serif;
   background: url(../assets/images/ui/buttons/button-bg.png);
@@ -1031,12 +1014,14 @@ body {
   transform: translateX(-50%);
   width: 500px;
   top: 50%;
-  margin-top: -50px; }
+  margin-top: -130px; }
   #intro-rolechooser-container .intro-rolechooser-title {
     text-align: center;
-    color: white; }
+    color: white;
+    line-height: 130%; }
   #intro-rolechooser-container .intro-rolechooser-input {
-    text-align: left; }
+    text-align: left;
+    margin-top: 25px; }
     #intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
       font-family: "Avenir", sans-serif;
       font-size: 20px;
@@ -1047,7 +1032,7 @@ body {
       position: relative;
       width: 500px;
       height: 40px;
-      margin: 20px 0px; }
+      margin: 15px 0px; }
       #intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
         font-family: "Avenir", sans-serif;
         color: white;
@@ -1070,8 +1055,7 @@ body {
   font-family: "belligerent_madnessregular", sans-serif;
   text-transform: uppercase;
   font-size: 3em;
-  color: #444;
-  opacity: 0.85;
+  color: #333;
   position: relative;
   margin: 0px auto;
   text-align: center;
@@ -1089,14 +1073,13 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: relative;
-  margin: 50px 0px;
+  margin: 20px 0px 70px;
   padding: 20px 0px 30px 30px;
   width: 400px;
-  height: 300px;
-  border: 2px white solid; }
+  height: 300px; }
 
 .conclusion-record {
-  background: url(../assets/images/conclusion/conclusion-record.png) no-repeat;
+  background: url(../assets/images/intro/intro-record.png) no-repeat;
   background-size: cover;
   width: 330px;
   height: 330px;
@@ -1105,7 +1088,7 @@ body {
   display: block; }
 
 .conclusion-record-light {
-  background: url(../assets/images/conclusion/conclusion-record-light.png) no-repeat;
+  background: url(../assets/images/intro/intro-record-light.png) no-repeat;
   background-size: cover;
   width: 330px;
   height: 330px;
@@ -1114,10 +1097,12 @@ body {
   display: block; }
 
 .conclusion-record-arm {
-  background: url(../assets/images/conclusion/conclusion-record-arm.png) no-repeat;
-  width: 224px;
-  height: 300px;
-  right: 0px;
+  background: url(../assets/images/intro/intro-record-arm.png) no-repeat;
+  width: 202px;
+  height: 320px;
+  background-size: cover;
+  right: -40px;
+  top: -15px;
   position: absolute;
   display: block; }
 
@@ -1805,7 +1790,7 @@ body {
   -moz-border-radius: 10px;
   -webkit-border-radius: 10px;
   border-radius: 10px;
-  font-family: "ostrich_sansheavy", sans-serif;
+  font-family: "belligerent_madnessregular", sans-serif;
   font-size: 5em;
   font-weight: 700;
   border: 2px solid white;

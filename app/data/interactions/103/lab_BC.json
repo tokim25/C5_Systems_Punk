@@ -1,0 +1,50 @@
+{
+    "name": "Lab",
+
+    "assetManifest": [
+        {"id": "lab-bg", "src": "assets/images/textures/bg5.jpg"}
+    ],
+
+    "colors": {
+        "backgroundImage": "bg5"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Overview",
+                "body": "<p>Now that you’ve had a chance to look at the core systems that we use in the life of a deal, let’s get you some practice! Let’s practice using the Avails Tool and Salesforce.</p>"
+            },
+            {
+                "header": "The Goal",
+                "body": "<p>You have two goals in this lab:</p><ol><li>Pull avails using the Avails Tool</li><li>Manage and document a campaign in Salesforce</li></ol>"
+            },
+            {
+                "header": "Um<span class='special-class'>...</span> How<span class='special-class'>?</span>",
+                "body": "<p>Great question. We've created some specific resources to help you with this lab. Let's organize these resources as systems and documents.</p>"
+            },
+            {
+                "header": "Systems",
+                "body": "<p><b>The Avails Tool</b>. This is one of the tools that Client Services uses for checking avails for individual lines. Slingshot is the other tool that Client Services uses to check avails for entire orders. In this lab, you’ll just need the Avails Tool.</p><p><b>Salesforce TOPS Classroom</b>. This is a sandbox environment where you are free to explore, mess things up and get a good feel of Salesforce without messing up any live orders. This is also where your Unicorn Zombies opportunity.</p>"
+            },
+            {
+                "header": "Documents",
+                "body": "<p><b>Unicorn Zombies RFP</b>. The ad agency sent over the RFP for the Unicorn Zombies campaign. Use this document to recommend a media mix of products, and to pull avails.</p><p><b>Unicorn Zombies Insertion Order</b>. Fast-forward a bit. This is the client insertion order for the Unicorn Zombies campaign. Use this document to practice building your ad ops castle and managing the content section.</p>"
+            },
+            {
+                "header": "Resources",
+                "body": "<p>Click the link below to get your lab resources.</p><p><a class='lab-download' target='_blank' href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=06940000002WIMP'>Lab Assets</a></p><p>Once you've completed your lab assignment, click the Continue button.</p>"
+            }
+        ],
+        "conclusion": [
+            {
+                "header": "Conclusion",
+                "body": "<p>Mate! You just completed your first lab! Wasn't too bad, innit? We've got a few more labs planned for you in the Freshman year!</p>"
+            },
+            {
+                "header": "Badge Earned",
+                "body": "<p>The <b>Scowl and Slouch badge!</b></p><p> This one is pretty rare. It was only handed out at a secret concert at a small pub in Liverpool a few years ago. Definitely a keeper!</p>"
+            }
+        ]
+    }
+}

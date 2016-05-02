@@ -300,9 +300,13 @@ define([
 
 
         onInteractionComplete: function () {
-            this.model.set('isWinner', true);
-            this.showFinalFeedback(this.model.get('text').win);
-            this.stopAnimation();
+            //this.model.set('isWinner', true);
+            //this.showFinalFeedback(this.model.get('text').win);
+            //this.stopAnimation();
+            setTimeout(function () {
+                this.showConclusion();
+            }.bind(this), 1000)
+
         },
 
         constructInteraction: function () {

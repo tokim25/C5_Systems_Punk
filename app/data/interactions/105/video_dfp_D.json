@@ -1,0 +1,30 @@
+{
+    "name": "DFP",
+
+    "assetManifest": [
+        {"id": "dfp-bg", "src": "assets/images/textures/bg10.jpg"}
+    ],
+
+    "colors": {
+        "backgroundImage": "bg10"
+    },
+    "text": {
+        "splash": [
+            {
+                "header": "Directions",
+                "body": "<p>DFP, or DoubleClick for Publishers, is going to be one of your primary resources for the pre-launch and post-launch phases of your deal. And the way that the Performance team uses DFP is totally different than your peers in the other sales channels.</p><p>In this video, Erin O’Callaghan shows you how to navigate DFP and the basics of reading the data for your order and its line items.</p><p>Note: You may also want to refer back to this video during the School of Motown.</p>"
+            }
+        ],
+        "conclusion": [
+            {
+                "header": "Directions",
+                "body": "<p></p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoClass": "vid-1152",
+
+    "videoPath": "assets/videos/dfp_D"
+}
