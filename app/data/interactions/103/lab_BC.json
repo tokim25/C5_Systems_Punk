@@ -25,7 +25,7 @@
             },
             {
                 "header": "Systems",
-                "body": "<p><b>The Avails Tool</b>. This is one of the tools that Client Services uses for checking avails for individual lines. Slingshot is the other tool that Client Services uses to check avails for entire orders. In this lab, you’ll just need the Avails Tool.</p><p><b>Salesforce TOPS Classroom</b>. This is a sandbox environment where you are free to explore, mess things up and get a good feel of Salesforce without messing up any live orders. This is also where your Unicorn Zombies opportunity.</p>"
+                "body": "<p><b>The Avails Tool</b>. This is one of the tools that Client Services uses for checking avails for individual lines. Slingshot is the other tool that Client Services uses to check avails for entire orders. In this lab, you’ll just need the Avails Tool.</p><p><b>Salesforce TOPS Classroom</b>. This is a sandbox environment where you are free to explore, mess things up and get a good feel of Salesforce without messing up any live orders. This is also where your Unicorn Zombies opportunity lives.</p>"
             },
             {
                 "header": "Documents",
