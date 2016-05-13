@@ -2295,28 +2295,37 @@ body {
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  top: 9%;
-  width: 75%;
-  pointer-events: none;
+  top: 12%;
   box-sizing: border-box; }
+  .video-container.vid-1280 {
+    width: 75%; }
+  .video-container.vid-1152 {
+    width: 70%; }
   .video-container video {
     width: 100%;
     height: auto;
-    box-sizing: border-box; }
-  .video-container:before {
-    content: " ";
-    position: absolute;
-    top: 0px;
-    left: 0px;
-    right: 0px;
-    bottom: 0px;
+    box-sizing: border-box;
+    position: relative; }
+  .video-container .video-bg {
     pointer-events: none; }
   .video-container.vid-1152:before {
     background: url(../assets/images/video/video-bg-1152.png) no-repeat;
-    background-size: 100% 100%; }
+    background-size: contain;
+    content: " ";
+    position: absolute;
+    left: -20px;
+    top: -20px;
+    bottom: -26px;
+    right: -20px; }
   .video-container.vid-1280:before {
     background: url(../assets/images/video/video-bg-1280.png) no-repeat;
-    background-size: 100% 100%; }
+    background-size: contain;
+    content: " ";
+    position: absolute;
+    left: -36px;
+    top: -30px;
+    bottom: -26px;
+    right: -29px; }
 
 .video-embedded-container {
   pointer-events: none;

@@ -9,37 +9,49 @@
 
 .video-container {
   @include horizontal-align();
-  top: 9%;
-  width: 75%;
-
-  pointer-events: none;
+  top: 12%;
+  &.vid-1280 {
+    width: 75%;
+  }
+  &.vid-1152 {
+    width: 70%;
+  }
 
   & video {
     width: 100%;
     height: auto;
     box-sizing: border-box;
     //border-bottom: 8px solid black;
+    position: relative;
+  }
+  & .video-bg {
+
+    pointer-events: none;
   }
 
   box-sizing: border-box;
-  &:before {
-    content: " ";
-    position: absolute;
-    top: 0px;
-    left: 0px;
-    right: 0px;
-    bottom: 0px;
-    pointer-events: none;
 
-  }
 
   &.vid-1152:before {
     background: url(../assets/images/video/video-bg-1152.png) no-repeat;
-    background-size: 100% 100%;
+    background-size: contain;
+    content: " ";
+    position: absolute;
+    left: -20px;
+    top: -20px;
+    bottom: -26px;
+    right: -20px;
+
   }
   &.vid-1280:before {
     background: url(../assets/images/video/video-bg-1280.png) no-repeat;
-    background-size: 100% 100%;
+    background-size: contain;
+    content: " ";
+    position: absolute;
+    left: -36px;
+    top: -30px;
+    bottom: -26px;
+    right: -29px;
   }
 
 }
