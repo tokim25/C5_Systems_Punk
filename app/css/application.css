@@ -1929,6 +1929,9 @@ body {
       margin: 10px 0; }
     #debug-view .debug-popup .close-x-button {
       pointer-events: all; }
+    #debug-view .debug-popup .debug-version {
+      font-weight: 400;
+      font-style: italic; }
     #debug-view .debug-popup .debug-label-row .debug-fold-arrow {
       background: url(../assets/images/ui/debug-arrow.png);
       position: absolute;
