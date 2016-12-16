@@ -198,7 +198,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, #video-view, #quiz-view {
+.nav-slideout-container, #intro-view, #badge-view, #progress-view, #winfocus-container, #ta-view, #debug-view, .splash-view, #video-view, #quiz-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -974,52 +974,76 @@ body {
 @keyframes tvplay {
   100% {
     background-position: 0px -1700px; } }
-.intro-container .intro-title {
+#intro-view img {
+  display: block; }
+
+.intro-maximize-window {
+  color: white;
+  font-family: "Avenir", sans-serif;
+  font-size: 2.4vw;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute; }
+
+.intro-pandora-logo {
+  position: absolute;
+  bottom: 25px;
+  left: 25px; }
+
+.intro-rote-logo {
+  position: absolute;
+  bottom: 25px;
+  right: 25px; }
+
+.intro-academy-group {
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 328px;
+  height: 226px;
+  text-align: center; }
+  .intro-academy-group .intro-academy-logo {
+    position: absolute;
+    left: 50%;
+    margin-left: -68px; }
+  .intro-academy-group .intro-academy-text {
+    position: absolute;
+    bottom: 0px; }
+
+.intro-banner-container {
+  width: 75%;
+  height: 50%;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  top: 5%; }
-
-.intro-element {
-  position: absolute; }
+  transform: translateX(-50%); }
+  .intro-banner-container .intro-banner {
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute; }
 
 #intro-continue-button {
-  box-sizing: border-box;
-  width: 200px;
-  height: 73px;
-  padding-top: 22px;
-  color: #000;
-  font-size: 3.6em;
-  font-weight: 700;
-  font-family: "vtks_rashregular", sans-serif;
-  background: url(../assets/images/ui/buttons/button-bg.png);
-  text-align: center;
-  -webkit-transform: rotate(3deg);
-  -moz-transform: rotate(3deg);
-  -ms-transform: rotate(3deg);
-  -o-transform: rotate(3deg);
-  transform: rotate(3deg);
-  pointer-events: all;
-  transition: all 0.2s;
-  cursor: pointer; }
+  background: url(../assets/images/intro/intro-continue-button.png) no-repeat;
+  width: 60px;
+  height: 60px;
+  margin-left: 20px;
+  margin-top: -13px;
+  float: right;
+  cursor: pointer;
+  opacity: 0; }
   #intro-continue-button:hover {
-    -webkit-transform: rotate(-4deg);
-    -moz-transform: rotate(-4deg);
-    -ms-transform: rotate(-4deg);
-    -o-transform: rotate(-4deg);
-    transform: rotate(-4deg); }
-  #intro-continue-button:active {
-    -webkit-transform: rotate(-4deg);
-    -moz-transform: rotate(-4deg);
-    -ms-transform: rotate(-4deg);
-    -o-transform: rotate(-4deg);
-    transform: rotate(-4deg); }
-  #intro-continue-button.disabled {
-    cursor: default;
-    pointer-events: none;
-    opacity: 0.4; }
+    -webkit-transform: scale(1.1, 1.1);
+    transform: scale(1.1, 1.1); }
+  #intro-continue-button.enabled {
+    opacity: 1; }
 
 #intro-rolechooser-container {
   position: absolute;
@@ -1027,59 +1051,18 @@ body {
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  width: 500px;
-  top: 50%;
-  margin-top: -130px; }
-  #intro-rolechooser-container .intro-rolechooser-title {
-    text-align: center;
-    color: white;
-    line-height: 130%; }
-  #intro-rolechooser-container .intro-rolechooser-input {
-    text-align: left;
-    margin-top: 25px; }
-    #intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
-      font-family: "Avenir", sans-serif;
+  margin-left: 40px;
+  top: 55%; }
+  #intro-rolechooser-container .input-item {
+    position: relative;
+    height: 40px;
+    margin: 20px 0px; }
+    #intro-rolechooser-container .input-item #intro-user-role {
+      height: 34px;
+      overflow: hidden;
+      background-color: white;
       font-size: 20px;
-      height: 28px;
-      width: 300px;
-      padding-left: 10px; }
-    #intro-rolechooser-container .intro-rolechooser-input .input-item {
-      position: relative;
-      width: 500px;
-      height: 40px;
-      margin: 15px 0px; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
-        font-family: "Avenir", sans-serif;
-        color: white;
-        text-align: right;
-        width: 85px;
-        float: left;
-        font-size: 20px;
-        padding: 9px; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-name, #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
-        float: left; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
-        width: 310px;
-        height: 34px;
-        overflow: hidden;
-        background-color: white;
-        font-size: 20px;
-        border: 1px solid #ccc; }
-
-.intro-text {
-  font-family: "belligerent_madnessregular", sans-serif;
-  text-transform: uppercase;
-  font-size: 3em;
-  color: #333;
-  position: relative;
-  margin: 0px auto;
-  text-align: center;
-  font-weight: 900;
-  mix-blend-mode: color-burn; }
-
-#img-intro-record img {
-  position: absolute;
-  display: block; }
+      border: 1px solid #ccc; }
 
 .conclusion-record-container {
   position: absolute;
