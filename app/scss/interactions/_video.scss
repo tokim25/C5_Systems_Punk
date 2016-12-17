@@ -7,14 +7,42 @@
   }
 }
 
+@media screen and (max-height: 800px) {
+  .video-container {
+    &.vid-1280 {
+      width: 70% !important;
+    }
+
+
+    &.vid-1152 {
+      width: 65% !important;
+    }
+  }
+
+
+}
+@media screen and (max-height: 650px)  {
+  .video-container {
+    &.vid-1280 {
+      width: 65% !important;
+    }
+
+    &.vid-1152 {
+      width: 60% !important;
+    }
+  }
+
+}
+
+
 .video-container {
-  @include horizontal-align();
-  top: 12%;
+  @include center-align();
+  margin-top: 20px;
   &.vid-1280 {
-    width: 75%;
+    width: 80%;
   }
   &.vid-1152 {
-    width: 70%;
+    width: 75%;
   }
 
   & video {

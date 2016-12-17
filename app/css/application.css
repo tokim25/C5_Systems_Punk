@@ -1062,7 +1062,7 @@ body {
       overflow: hidden;
       background-color: white;
       font-size: 20px;
-      border: 1px solid #ccc; }
+      border: 1px solid #000; }
 
 .conclusion-record-container {
   position: absolute;
@@ -1075,6 +1075,9 @@ body {
   padding: 20px 0px 30px 30px;
   width: 400px;
   height: 300px; }
+
+#intro-view .splash-text-container {
+  width: 750px; }
 
 .conclusion-record {
   background: url(../assets/images/intro/intro-record.png) no-repeat;
@@ -2275,18 +2278,28 @@ body {
   right: 3%;
   bottom: 3%; }
 
+@media screen and (max-height: 800px) {
+  .video-container.vid-1280 {
+    width: 70% !important; }
+  .video-container.vid-1152 {
+    width: 65% !important; } }
+@media screen and (max-height: 650px) {
+  .video-container.vid-1280 {
+    width: 65% !important; }
+  .video-container.vid-1152 {
+    width: 60% !important; } }
 .video-container {
-  position: absolute;
+  top: 50%;
   left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  top: 12%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  margin-top: 20px;
   box-sizing: border-box; }
   .video-container.vid-1280 {
-    width: 75%; }
+    width: 80%; }
   .video-container.vid-1152 {
-    width: 70%; }
+    width: 75%; }
   .video-container video {
     width: 100%;
     height: auto;
