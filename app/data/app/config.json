@@ -1,9 +1,10 @@
 {
     "projectTitle": "The School of Punk: Intro to Systems",
     "projectID": "systems",
-    "version": "Beta 2.2",
     "schoolName": "Punk",
-    "JIRAEnabled": true,
+    "version": "Beta 2.4",
+    "appVersion": 2.0,
+    "JIRAEnabled": false,
     "inLMS": false,
     "LMSType": "SCORM",
     "hasIntro": true,
