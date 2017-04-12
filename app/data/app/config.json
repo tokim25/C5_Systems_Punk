@@ -87,8 +87,7 @@
             {"id": "local", "title": "Local Associate Campaign Specialist"},
             {"id": "inside", "title": "Inside Associate Campaign Specialist"},
             {"id": "performance", "title": "Performance Account Manager"},
-            {"id": "performance", "title": "Performance Sales Planner"},
-            {"id": "national", "title": "ANZ Account Manager"}
+            {"id": "national", "title": "ANZ Campaign Specialist"}
         ]
     }
 
