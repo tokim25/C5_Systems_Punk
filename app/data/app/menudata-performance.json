@@ -64,39 +64,14 @@
 
         },
         {
-            "name": "Campaign Insights",
+            "name": "ARIA (Campaign Reporting Tool)",
             "id": "104",
             "modules": [
                 {
-                    "title": "Video 1: The Dashboard View",
-                    "moduleName": "VideoDashboard",
+                    "title": "Video: ARIA",
+                    "moduleName": "Aria",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/104/campaigninsights1.json",
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "Video 2: The Products Table",
-                    "moduleName": "VideoProdTable",
-                    "path": "interactions/video/module",
-                    "url": "data/interactions/104/campaigninsights2.json",
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "Video 3: Geographies and Demographics",
-                    "moduleName": "VideoGeoDem",
-                    "path": "interactions/video/module",
-                    "url": "data/interactions/104/campaigninsights3.json",
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "Video 4: Exporting",
-                    "moduleName": "VideoExporting",
-                    "path": "interactions/video/module",
-                    "url": "data/interactions/104/campaigninsights4.json",
-                    "badge": {"id":"badge3", "name": "The Stick & Poke"},
+                    "url": "data/interactions/104/aria.json",
                     "status": 0,
                     "points": 10
                 }

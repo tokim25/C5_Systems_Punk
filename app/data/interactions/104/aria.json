@@ -1,0 +1,29 @@
+{
+    "name": "Video: ARIA",
+
+    "assetManifest": [
+        {"id": "bg6", "src": "assets/images/textures/bg6.jpg"}
+    ],
+
+    "colors": {
+        "backgroundImage": "bg6"
+    },
+
+    "text": {
+        "splash": [
+            {
+                "header": "Introduction",
+                "body": "<p>ARIA is built to provide visually rich data about any currently running or completed campaign. This tool is pretty awesome. It aggregates a bunch of data sources into a single source of truth for campaign data. You can see which targeted geos and demos are performing the best. You can even report on click through rates, sponsored listening, and viewability.</p>"
+            },
+            {
+                "header": "Introduction",
+                "body": "<p>How does all this data help you? The big goal of this tool is to help you tell your clients better stories about their campaigns using data. You can use ARIA throughout the life of a deal. In the pre-sale phase, you can look at past performance of a previous campaign to help develop better media plan recommendations. You can also use this tool after a campaign has launched to recommend optimizations and renewals.</p><p>Follow along in the actual tool as we walk you through the basics of ARIA. You can access this tool in your Web browser by typing “go/aria”.</p><p>Don’t have access? Ask your TA for help!</p>"
+            }
+        ],
+        "onscreenDirections": ""
+    },
+
+    "videoClass": "vid-1152",
+
+    "videoPath": "assets/videos/aria"
+}
