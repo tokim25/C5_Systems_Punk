@@ -2,7 +2,7 @@
     "projectTitle": "The School of Punk: Intro to Systems",
     "projectID": "systems",
     "schoolName": "Punk",
-    "version": "Gold 1.1",
+    "version": "Gold 1.2",
     "appVersion": 3.0,
     "JIRAEnabled": false,
     "inLMS": false,
@@ -88,7 +88,12 @@
             {"id": "local", "title": "Local Associate Campaign Specialist"},
             {"id": "inside", "title": "Inside Associate Campaign Specialist"},
             {"id": "performance", "title": "Performance Account Manager"},
-            {"id": "national", "title": "ANZ Campaign Specialist"}
+            {"id": "national", "title": "ANZ Campaign Specialist"},
+
+            {"id": "national", "title": "Roadie National"},
+            {"id": "local", "title": "Roadie Local"},
+            {"id": "inside", "title": "Roadie Inside"},
+            {"id": "performance", "title": "Roadie Performance"}
         ]
     }
 
