@@ -2,7 +2,7 @@
     "projectTitle": "The School of Punk: Intro to Systems",
     "projectID": "systems",
     "schoolName": "Punk",
-    "version": "Gold 1.2",
+    "version": "Gold 1.3",
     "appVersion": 3.0,
     "JIRAEnabled": false,
     "inLMS": false,
@@ -11,7 +11,7 @@
     "hasIntro": true,
     "hasConclusion": true,
     "isRoleFiltered": true,
-    "defaultRole": "national",
+    "defaultRole": "national_as",
     "alwaysShowIntro": false,
     "roleType": "",
     "lockingMode": "linear",
@@ -78,24 +78,24 @@
 
     "roleChooser": {
         "roles": [
-            {"id": "national", "title": "Non-Client Services"},
-            {"id": "national", "title": "National Account Strategist"},
-            {"id": "national", "title": "Local Account Strategist"},
-            {"id": "national", "title": "National Campaign Specialist"},
-            {"id": "local", "title": "Local Campaign Specialist"},
-            {"id": "inside", "title": "Inside Campaign Specialist"},
-            {"id": "national", "title": "National Associate Campaign Specialist"},
-            {"id": "local", "title": "Local Associate Campaign Specialist"},
-            {"id": "inside", "title": "Inside Associate Campaign Specialist"},
-            {"id": "performance", "title": "Performance Account Manager"},
-            {"id": "national", "title": "ANZ Campaign Specialist"},
+            {"id": "national_noncs", "title": "Non-Client Services"},
+            {"id": "national_as", "title": "National Account Strategist"},
+            {"id": "national_las", "title": "Local Account Strategist"},
+            {"id": "national_cs", "title": "National Campaign Specialist"},
+            {"id": "local_cs", "title": "Local Campaign Specialist"},
+            {"id": "inside_cs", "title": "Inside Campaign Specialist"},
+            {"id": "national_acs", "title": "National Associate Campaign Specialist"},
+            {"id": "local_acs", "title": "Local Associate Campaign Specialist"},
+            {"id": "inside_acs", "title": "Inside Associate Campaign Specialist"},
+            {"id": "performance_acs", "title": "Performance Account Manager"},
+            {"id": "national_anzcs", "title": "ANZ Campaign Specialist"},
 
             {"id": "eng", "title": "Engineering", "filter": "eng"},
 
-            {"id": "national", "title": "Roadie National"},
-            {"id": "local", "title": "Roadie Local"},
-            {"id": "inside", "title": "Roadie Inside"},
-            {"id": "performance", "title": "Roadie Performance"}
+            {"id": "national_rd", "title": "Roadie National"},
+            {"id": "local_rd", "title": "Roadie Local"},
+            {"id": "inside_rd", "title": "Roadie Inside"},
+            {"id": "performance_rd", "title": "Roadie Performance"}
         ]
     }
 
