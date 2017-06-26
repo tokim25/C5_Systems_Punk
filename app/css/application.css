@@ -840,6 +840,8 @@ body {
     height: 20px;
     background: url(../assets/images/ui/menu-status-icons.png) no-repeat;
     pointer-events: none; }
+  .menu-button.mark-as-done {
+    opacity: 0.7; }
   .menu-button.locked {
     cursor: default;
     pointer-events: none; }

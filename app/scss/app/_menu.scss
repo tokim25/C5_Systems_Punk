@@ -192,6 +192,10 @@
     pointer-events: none;
   }
 
+  &.mark-as-done {
+    opacity: 0.7;
+  }
+
   &.locked {
     & .menu-button-label {
       opacity: 0.8;
