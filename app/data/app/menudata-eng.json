@@ -1,5 +1,9 @@
 {
     "lockingMode": "open",
+    "roleAlert": {
+        "header": "Hey there!",
+        "body": "<p>It looks like you’re not in Client Services, which means you are only required to take certain parts of Freshman Year. As you scroll through the menu, some items will be crossed out. Those items are still accessible if you’re interested, but are an optional part of your coursework. Everything else in the list that is not crossed out is required for you to complete. Have fun!</p>"
+    },
     "menu": [
         {
             "name": "Intro to Systems",
@@ -10,7 +14,7 @@
                     "moduleName": "IntroPodcast",
                     "path": "interactions/video/module",
                     "url": "data/interactions/101/intro_podcast_A.json",
-                    "status": 2,
+                    "status": 0,
                     "points": 10,
                     "markAsDone": true
                 }
@@ -27,7 +31,7 @@
                     "path": "interactions/video/module",
                     "url": "data/interactions/102/video_salesforce.json",
                     "badge": {"id":"badge1", "name": "The Skulliwag"},
-                    "status": 2,
+                    "status": 0,
                     "points": 10
                 }
             ]
