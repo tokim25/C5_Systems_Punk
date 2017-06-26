@@ -842,6 +842,8 @@ body {
     pointer-events: none; }
   .menu-button.mark-as-done {
     opacity: 0.7; }
+    .menu-button.mark-as-done .menu-button-label {
+      text-decoration: line-through; }
   .menu-button.locked {
     cursor: default;
     pointer-events: none; }

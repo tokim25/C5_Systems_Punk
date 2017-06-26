@@ -194,6 +194,9 @@
 
   &.mark-as-done {
     opacity: 0.7;
+    & .menu-button-label {
+      text-decoration: line-through;
+    }
   }
 
   &.locked {
