@@ -3,7 +3,7 @@
     "projectID": "systems",
     "schoolName": "Punk",
     "version": "Gold 1.3",
-    "appVersion": 3.0,
+    "appVersion": 3.2,
     "JIRAEnabled": false,
     "inLMS": false,
     "LMSType": "SCORM",
@@ -79,8 +79,7 @@
     "roleChooser": {
         "roles": [
             {"id": "national_noncs", "title": "Non-Client Services", "menu": "national"},
-            {"id": "national_as", "title": "National Account Strategist", "menu": "national"},
-            {"id": "national_las", "title": "Local Account Strategist", "menu": "national"},
+            {"id": "national", "title": "Account Strategist", "menu": "national"},
             {"id": "national_cs", "title": "National Campaign Specialist", "menu": "national"},
             {"id": "local_cs", "title": "Local Campaign Specialist", "menu": "local"},
             {"id": "inside_cs", "title": "Inside Campaign Specialist", "menu": "inside"},
