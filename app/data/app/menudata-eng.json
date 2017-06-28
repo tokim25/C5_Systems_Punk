@@ -15,8 +15,7 @@
                     "path": "interactions/video/module",
                     "url": "data/interactions/101/intro_podcast_A.json",
                     "status": 0,
-                    "points": 10,
-                    "markAsDone": true
+                    "points": 10
                 }
             ]
 
@@ -47,8 +46,7 @@
                     "path": "interactions/video/module",
                     "url": "data/interactions/103/video_availstool.json",
                     "status": 0,
-                    "points": 10,
-                    "markAsDone": true
+                    "points": 10
                 },
                 {
                     "title": "Lab: Systems",
@@ -56,6 +54,7 @@
                     "path": "interactions/lab/module",
                     "url": "data/interactions/103/lab_A.json",
                     "badge": {"id":"badge2", "name": "The Scowl & Slouch"},
+                    "markAsDone": true,
                     "status": 0,
                     "points": 10
                 }
@@ -87,8 +86,7 @@
                     "path": "interactions/video/module",
                     "url": "data/interactions/105/video_dfp_ABC.json",
                     "status": 0,
-                    "points": 10,
-                    "markAsDone": true
+                    "points": 10
                 },
                 {
                     "title": "Quiz",
@@ -96,9 +94,9 @@
                     "path": "interactions/quiz_graffiti/module",
                     "url": "data/interactions/105/quiz.json",
                     "badge": {"id":"badge4", "name": "The Kaleidoscope"},
+                    "markAsDone": true,
                     "status": 0,
-                    "points": 10,
-                    "markAsDone": true
+                    "points": 10
                 }
             ]
 
