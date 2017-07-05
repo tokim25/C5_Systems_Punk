@@ -2255,6 +2255,14 @@ body {
     position: relative; }
   .video-container .video-bg {
     pointer-events: none; }
+  .video-container .onscreen-notes {
+    position: absolute;
+    text-align: center;
+    color: black;
+    top: 102%;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: 1px 2px 4px rgba(255, 255, 255, 0.7); }
   .video-container.vid-1152:before {
     background: url(../assets/images/video/video-bg-1152.png) no-repeat;
     background-size: contain;
