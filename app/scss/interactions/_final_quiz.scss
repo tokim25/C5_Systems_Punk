@@ -1,0 +1,139 @@
+
+#final-quiz-view {
+  @extend %view;
+
+  & .button-container {
+    width: 100%;
+    margin-bottom: 20px;
+    margin-top: -100px;
+    height: 30px;
+    & .main-button {
+      position: relative;
+      float: right;
+      margin-right: 20px;
+    }
+  }
+
+  & .final-quiz-container {
+    position: absolute;
+    top: 65px;
+    left: 50px;
+    right: 30px;
+    bottom: 50px;
+    padding: 30px 50px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    overflow: scroll;
+
+    //column-count: 2;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+
+    counter-reset: quiz-counter;
+    font-family: "Avenir", sans-serif;
+
+    & .final-quiz-question {
+      width: 45%;
+      margin-bottom: 30px;
+      padding-left: 24px;
+      position: relative;
+
+      &.correct {
+        opacity: 0.4;
+      }
+
+      &::before {
+        content: counter(quiz-counter) '.';
+        counter-increment: quiz-counter;
+        font-size: 18px;
+        font-weight: 500;
+        text-align: right;
+        padding-top: 2px;
+        color: black;
+        position: absolute;
+        top: 0;
+        left: -8px;
+        width: 24px;
+        height: 24px;
+      }
+    }
+    & .final-quiz-text {
+      color: black;
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 10px;
+      font-family: inherit;
+      line-height: 130%;
+    }
+    & .final-quiz-feedback {
+      color: darkred;
+      font-size: 16px;
+      font-style: italic;
+      padding: 10px;
+      margin-bottom: 10px;
+      margin-right: 20px;
+      //border: 1px solid white;
+      background: white;
+      border-radius: 6px;
+      font-family: inherit;
+      display: none;
+    }
+    & .final-quiz-answer-choice {
+      position: relative;
+      color: rgba(0, 0, 0, 0.8);
+      font-size: 16px;
+      padding: 8px 0;
+      padding-left: 30px;
+      font-family: inherit;
+      &:before {
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        content: '';
+        left: 0px;
+        top: 5px;
+      }
+      &.enabled {cursor: pointer;}
+      &.sata:before {
+        background: url(../assets/images/ui/final_quiz/btn-sata.png) no-repeat;
+      }
+      &.choice:before {
+        background: url(../assets/images/ui/final_quiz/btn-radio.png) no-repeat;
+      }
+      &.enabled:hover {
+        color: rgba(0, 0, 0, 1);
+        &:before {
+          background-position: 0 -20px;
+        }
+      }
+      &.selected {
+        color: rgba(0, 0, 0, 1);
+      }
+      &.selected:before {
+        background-position: 0 -40px;
+      }
+      &.enabled.selected:hover:before {
+        background-position: 0 -60px;
+      }
+      &.correct:after {
+        background: url(../assets/images/ui/final_quiz/check.png) no-repeat;
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        content: '';
+        left: -50px;
+        top: 5px;
+      }
+    }
+  }
+
+  & .final-quiz-popup {
+    @include horizontal-align;
+    top: 10%;
+    right: auto;
+    bottom: auto;
+  }
+}

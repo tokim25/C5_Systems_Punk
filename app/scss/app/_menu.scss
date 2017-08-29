@@ -89,7 +89,7 @@
   @include rotate(-17deg);
 }
 #mod-6 {
-  top: 5730px;
+  top: 5710px;
   left: 50%;
   margin-left: 0px;
   @include rotate(7deg);
@@ -285,25 +285,6 @@
   50% {transform: translateY(5px);}
 }
 
-#tv {
-  width: 646px;
-  height: 425px;
-  & #tv-screen {
-    background: url(../assets/images/menu/tv-screen.png) no-repeat;
-    width: 646px;
-    height: 425px;
-    position: absolute;
-    top: 0px;
-    left: 0px;
 
-  }
-  &.active #tv-screen {
-    animation: tvplay .6s steps(4) infinite;
-  }
-}
-
-@keyframes tvplay {
-  100% { background-position:0px -1700px; }
-}
 
 

@@ -99,6 +99,14 @@
             "id": "106",
             "modules": [
                 {
+                    "title": "Final Quiz",
+                    "moduleName": "FinalQuiz",
+                    "path": "app/interactions/final_quiz/module",
+                    "url": "data/interactions/106/quiz_punk_ABCD.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Conclusion",
                     "moduleName": "Conclusion",
                     "path": "app/conclusion/conclusionmodule",

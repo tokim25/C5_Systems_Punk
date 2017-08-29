@@ -1,0 +1,294 @@
+{
+    "name": "Final Quiz",
+    "assetManifest": [
+        {"id": "finalquiz-splash-bg", "src": "assets/images/textures/bg11.jpg"},
+        {"id": "finalquiz-splash-bg", "src": "assets/images/textures/bg-finalquiz.jpg"}
+    ],
+    "colors": {
+        "backgroundImage": "bg11",
+        "backgroundImage2": "bg-finalquiz"
+    },
+    "randomize": true,
+    "randomizeChoices": true,
+    "maxAttempts": 3,
+    "passingScore": 80,
+    "text": {
+        "splash": [
+            {
+                "header": "Test Your Knowledge!",
+                "body": []
+            }
+        ],
+        "introMessage": {
+            "attempt0": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You will have three attempts to pass (a passing score is 80%). Are you ready? Let’s go!</p>",
+            "attempt1": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You have two more attempts to pass (a passing score is 80%). Are you ready? Let’s go!</p>",
+            "attempt2": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You have one more attempt to pass (a passing score is 80%). Are you ready? Let’s go!</p>"
+        },
+        "feedback": {
+            "pass": {
+                "header": "Congratulations!",
+                "body": "<p>Congratulations, you’ve passed the quiz with a score of [score]. Feel free to review your quiz one last time!</p>"
+            },
+            "retry": {
+                "header": "Not quite!",
+                "body": "<p>Sorry, you have not passed the quiz. Review the questions you answered incorrectly, read the feedback, and then try the quiz again. Remember, you only have [nAttempts] more [attempts] to pass.</p>"
+            },
+            "fail": {
+                "header": "Sorry!",
+                "body": "<p>Your score of [score] is lower than the 80% score required to pass. Review the questions, read the feedback, and discuss the questions you answered incorrectly with your TA. Also, go back and review specific modules of the course one more time to be sure you understand why your answers were incorrect.</p>"
+            }
+        },
+        "errors": {
+            "notComplete": {
+                "header": "Not so fast!",
+                "body": "<p>You've left some questions unanswered. Make sure you've answered all of the questions before clicking Submit.</p>"
+            }
+        }
+
+    },
+    "questions": [
+        {
+            "index": 0,
+            "text": "Which system is being described? This is a customer relationship management system. The Sales and Client Services teams use it to track their revenue pipeline and all the documentation for our campaigns.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Slingshot",
+                    "feedback": "Slingshot is one of the core products used by Client Services throughout the Life of a Deal for media planning, inventory forecasting, etc.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Salesforce",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "ARIA",
+                    "feedback": "ARIA provides you one location to pull together first and third party campaign delivery data for your currently running and completed campaigns.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Avails Tool",
+                    "feedback": "This tool helps you pull impression inventory forecasts for individual ad products.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 1,
+            "text": "Which system is being described? This is a Google product that we use as our ad server. Client Services teams upload final creatives and metadata for each line item, as well as monitoring impression delivery.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Slingshot",
+                    "feedback": "Slingshot is one of the core products used by Client Services throughout the Life of a Deal for media planning, inventory forecasting, etc.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "YieldEx",
+                    "feedback": "YieldEx is a tool used by the Performance sales channel to forecast non-guaranteed impression inventory.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Salesforce",
+                    "feedback": "This is a customer relationship management system used by Client Services and Sales.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "DFP",
+                    "feedback": "",
+                    "result": "correct"
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "text": "Which system is being described? This system is used for media planning, inventory forecasts, generating insertion orders, trafficking creative and optimizing campaigns.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "DFP",
+                    "feedback": "This is a Google product that we use as our ad server.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Slingshot",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "DFA",
+                    "feedback": "This is also a Google product but for advertisers.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "JIRA",
+                    "feedback": "This is the system Client Services uses to interact with the Audio, Design, AdTech, Theorem and a bunch of other different teams. Try Again",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 3,
+            "text": "Which tool is being described? This is a collection of different databases, one-sheets, and resources that live in the Pandora Wiki. They are used to measure internal metrics, such as daily thumbs, weekly unique visitors, time spent listening, and Pandora’s reach in different demographic and geographic markets.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Sales Research Tools",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "AdTech Helpdesk",
+                    "feedback": "AdTech Help Desk is where you submit tickets to AdTech.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Salesforce",
+                    "feedback": "This is a customer relationship management system used by Client Services and Sales.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Slingshot",
+                    "feedback": "Slingshot is one of the core products used by Client Services throughout the Life of a Deal for media planning, inventory forecasting, etc.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 4,
+            "text": "Which tool is being described? This tool provides you one location to pull together first and third party campaign delivery data and visuals for your currently running and completed campaigns. We use this to deliver revenue-driving insights that build Pandora’s position as a valued and essential partner to our advertising clients.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Salesforce",
+                    "feedback": "This is a customer relationship management system used by Client Services and Sales.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "ARIA",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Slingshot",
+                    "feedback": "Slingshot is one of the core products used by Client Services throughout the Life of a Deal for media planning, inventory forecasting, etc.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "JIRA",
+                    "feedback": "This is the system Client Services uses to interact with the Audio, Design, AdTech, Theorem and a bunch of other different teams. Try Again",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 5,
+            "text": "This section of Salesforce is where you should organize the materials needed to launch a campaign. You can store media plans, insertion orders, screenshots, and reports in this section for easy access and viewability.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "IO Approval Case",
+                    "feedback": "The IO Approval Case acts as a one stop shop to see all Approvals needed or received in regards to your order. Try Again",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Sales Planning",
+                    "feedback": "The Sales Planning section can act as a campaign checklist, which can also be found in your Ad Ops Castle.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Manage Content",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Notarized Script",
+                    "feedback": "This is in place to allow the Client Service member upload any scripts given by the client for notarization when the invoice is generated.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 6,
+            "text": "What is the best practice percentage to use when planning the share of voice for a Pandora audio ad product?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "50 percent",
+                    "feedback": "I think you overshot a little bit. Try again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "10 percent",
+                    "feedback": "I think this is a little bit too low. Try again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "30 percent",
+                    "feedback": "I think you overshot a little bit. Try again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "20 percent",
+                    "feedback": "",
+                    "result": "correct"
+                }
+            ]
+        },
+        {
+            "index": 7,
+            "text": "This performance tool is used to forecast non-guaranteed impression inventory — also known as remnant inventory.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Avails Tool",
+                    "feedback": "This tool helps you pull impression inventory forecasts for individual ad products.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "YieldEx",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Slingshot",
+                    "feedback": "Slingshot is one of the core products used by Client Services throughout the Life of a Deal for media planning, inventory forecasting, etc.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Salesforce",
+                    "feedback": "This is a customer relationship management system used by Client Services and Sales.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 8,
+            "text": "What percentage does your Salesforce opportunity need to be in order for Client Services to generate an insertion order in Slingshot?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "25 percent",
+                    "feedback": "Not quite.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "50 percent",
+                    "feedback": "I think you overshot a little bit",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "10 percent",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "90 percent",
+                    "feedback": "At this stage, Slingshot should allow you to send an insertion order for approval. That’s a little ahead of where we want to be, right?",
+                    "result": "incorrect"
+                }
+            ]
+        }
+    ]
+}
