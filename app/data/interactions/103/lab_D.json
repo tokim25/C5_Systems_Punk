@@ -16,22 +16,6 @@
                 "body": "<p>Now that you’ve had a chance to look at the core systems that we use in the life of a deal, let’s get you some practice! Let’s practice using YieldEx and Salesforce.</p>"
             },
             {
-                "header": "The Goal",
-                "body": "<p>You have two goals in this lab:</p><ol><li>Pull non-guaranteed impression avails using YieldEx</li><li>Manage and document a campaign in Salesforce</li></ol>"
-            },
-            {
-                "header": "Um<span class='special-class'>...</span> How<span class='special-class'>?</span>",
-                "body": "<p>Great question. We've created some specific resources to help you with this lab. Let's organize these resources as systems and documents.</p>"
-            },
-            {
-                "header": "Systems",
-                "body": "<p><b>YieldEx</b>. The performance team uses this tool for media planning. You’ll need this tool for any non-guaranteed impression inventory media planning.</p><p><b>Salesforce TOPS Classroom</b>. This is a sandbox environment where you are free to explore, mess things up and get a good feel of Salesforce without messing up any live orders. This is also where your Unicorn Zombies opportunity lives.</p>"
-            },
-            {
-                "header": "Documents",
-                "body": "<p><b>Unicorn Zombies RFP</b>. The ad agency sent over the RFP for the Unicorn Zombies campaign. Use this document to recommend a media mix of products, and to pull avails.</p><p><b>Unicorn Zombies Insertion Order</b>. Fast-forward a bit. This is the client insertion order for the Unicorn Zombies campaign. Use this document to practice building your ad ops castle and managing the content section.</p>"
-            },
-            {
                 "header": "Resources",
                 "body": "<p>Click the link below to get your lab resources.</p><p><a class='lab-download' target='_blank' href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=06940000002WIMe'>Lab Assets</a></p><p>Once you've completed your lab assignment, click the Continue button.</p>"
             }
