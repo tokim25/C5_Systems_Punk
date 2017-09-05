@@ -111,6 +111,7 @@
                     "moduleName": "FinalQuiz",
                     "path": "app/interactions/final_quiz/module",
                     "url": "data/interactions/106/quiz_punk_ABCD.json",
+                    "optional": ["national_rd","local_rd","inside_rd","performance_rd","national_noncs"],
                     "status": 0,
                     "points": 10
                 },
