@@ -15,13 +15,13 @@
   }
 
   & .final-quiz-container {
-    position: absolute;
     top: 65px;
-    left: 50px;
+    position: absolute;
+    left: 30px;
     right: 30px;
-    bottom: 50px;
-    padding: 30px 50px;
-    background: rgba(255, 255, 255, 0.4);
+    bottom: 30px;
+    padding: 30px 30px;
+    background: rgba(0, 0, 0, 0.2);
     border-radius: 8px;
     overflow: scroll;
 
@@ -36,9 +36,11 @@
     font-family: "Avenir", sans-serif;
 
     & .final-quiz-question {
-      width: 45%;
+      width: 44%;
       margin-bottom: 30px;
-      padding-left: 24px;
+      padding: 15px 15px 15px 50px;
+      position: relative;
+      background: rgba(255, 255, 255, 0.4);
       position: relative;
 
       &.correct {
@@ -51,11 +53,10 @@
         font-size: 18px;
         font-weight: 500;
         text-align: right;
-        padding-top: 2px;
         color: black;
         position: absolute;
-        top: 0;
-        left: -8px;
+        top: 16px;
+        left: 12px;
         width: 24px;
         height: 24px;
       }
@@ -124,7 +125,7 @@
         height: 20px;
         position: absolute;
         content: '';
-        left: -50px;
+        left: -30px;
         top: 5px;
       }
     }
