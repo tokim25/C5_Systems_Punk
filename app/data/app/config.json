@@ -1,4 +1,7 @@
 {
+    "utilsConfig": {
+        "loggingEnabled": true
+    },
     "projectTitle": "The School of Punk: Intro to Systems",
     "projectID": "systems",
     "schoolName": "Punk",

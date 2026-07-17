@@ -10,7 +10,7 @@
             <div id="menu-dev-container<%= index %>">
                 <% _.each(item.modules, function(module) { %>
                     <% var statusClass = module.status == 0 ? 'not-started' : module.status == 1 ? 'started' : 'completed';  %>
-                    <div id="menu-button-<%= module.moduleName %>" data-id="<%= module.moduleName %>" class="menu-button <%= statusClass %>"><div class="status-icon"></div><p><%= module.title %></p></div>
+                    <div id="menu-button-<%= module.moduleName %>" data-id="<%= module.moduleName %>" class="menu-button <%= statusClass %>"><div class="status-icon"></div><p class="menu-button-label"><%= module.title %></p></div>
                 <%  }); %>
             </div>
             <%  }); %>
